@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
-    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 19:30:00 +0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.Aussi sur Tou.tvRetrouvez les produits dérivés de La journée (est encore jeune) ici.</itunes:summary>
+    <item>
+      <title>Lundi 30 nov. 2026 : David Thibodeau et Hugues Sweeney</title>
+      <description>&lt;p&gt;Olivier nous fait écouter la musique de l’avocat et ancien rappeur Lawrence David. David Thibodeau explique comment s’acheter une île. Et le PDG de Télé-Québec, Hugues Sweeney, justifie le changement de cap de la chaîne.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292922/lundi-30-nov-2026-david-thibodeau-et-hugues-sweeney</link>
+      <pubDate>Mon, 30 Nov 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/f83f455d-bcc7-4c12-b8ce-48ddc56f222e/2026-11-30_14_16_00_lajourneeestencorejeuneohdio_0000_master.m3u8" length="39952000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/f83f455d-bcc7-4c12-b8ce-48ddc56f222e/2026-11-30_14_16_00_lajourneeestencorejeuneohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:41:37</itunes:duration>
+    </item>
     <item>
       <title>Samedi 28 nov. 2026 : Olivier Niquet en brochette</title>
       <description>&lt;p&gt;L’avocat ontarien Lawrence David explique pourquoi il conteste la loi québécoise sur le serment au roi. Éric Duhaime se dit prêt à prêter serment au roi en se cachant dans un garde-robe, en se croisant les doigts et en se bouchant le nez. Et la mairesse de Montréal, Soraya Martinez Ferrada, s’excuse d’avoir suggéré de manger du Kraft Dinner plutôt que du filet mignon si l’on manque d’argent.&lt;/p&gt;</description>
