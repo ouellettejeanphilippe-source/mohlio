@@ -18,7 +18,7 @@ python -m unittest
 ## Journal
 
 <!-- RUN_LOG_START -->
-Last update: 2026-12-01 11:03 UTC
+Last update: 2026-12-01 13:20 UTC
 
 ### Feeds
 
@@ -31,7 +31,7 @@ Last update: 2026-12-01 11:03 UTC
 - ✅ [histoire](https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml) — 21 episodes, latest 2026-11-30 18:30 ET
 - ✅ [hockey](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6104.xml) — 74 episodes, latest 2026-11-27 15:00 ET
 - ✅ [journee](https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml) — 119 episodes, latest 2026-11-30 14:30 ET
-- ✅ [niquet](https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml) — 104 episodes, latest 2026-11-30 08:00 ET
+- 🆕 [niquet](https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml) — 105 episodes, latest 2026-12-01 08:00 ET
 - ✅ [question](https://ouellettejeanphilippe-source.github.io/mohlio/feed_7791.xml) — 64 episodes, latest 2026-11-28 13:00 ET
 - ✅ [recherche](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6056.xml) — 106 episodes, latest 2026-11-30 19:06 ET
 - 🆕 [une](https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml) — 406 episodes, latest 2026-12-01 05:06 ET
