@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 30 Nov 2026 05:06:00 -0500</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 05:06:00 -0500</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 10:06:00 +0000</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:06:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/generateur-images/1x1/a-la-une-visuel-moteur-ohdio-gi.jpg</url>
       <title>À la une</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Mathieu Belhumeur est entouré de ses collaborateurs et collaboratrices pour présenter les principales nouvelles d'ici et d'ailleurs. Le tout sur un ton convivial. Un condensé de l'actualité pour bien démarrer la journée.</itunes:summary>
+    <item>
+      <title>Mardi 1 décembre 2026</title>
+      <description />
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/nouvelles-info-matin-canada-monde-politique/episodes/1242909/mardi-1-decembre-2026</link>
+      <pubDate>Tue, 01 Dec 2026 10:06:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/5fb22b48-121a-4ab5-b25b-93cbc42bd994/2026-12-01_05_06_00_alaune_0000_master.m3u8" length="22080000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/5fb22b48-121a-4ab5-b25b-93cbc42bd994/2026-12-01_05_06_00_alaune_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:23:00</itunes:duration>
+    </item>
     <item>
       <title>Serment au roi : une décision aujourd'hui</title>
       <description>&lt;p&gt;C'est aujourd'hui que la Cour d'appel du Québec doit rendre sa décision dans le dossier du serment du roi à l'Assemblée nationale. Une décision qui pourrait perturber le début des travaux parlementaires à Québec.&lt;/p&gt;</description>
