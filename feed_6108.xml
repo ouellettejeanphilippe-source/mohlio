@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6108.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Sat, 28 Nov 2026 11:00:00 +0000</pubDate>
-    <lastBuildDate>Sat, 28 Nov 2026 11:00:00 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/ca-sexplique-balado-premiere.jpg</url>
       <title>Ça s'explique</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Un sujet, un invité et une quinzaine de minutes pour en jaser. Du mardi au jeudi et le samedi, c'est le rendez-vous matinal que propose Alexis De Lancer. Il va au-delà de la nouvelle pour mieux comprendre les grands enjeux d'actualité.New York Festivals Radio Awards (2024) : finaliste dans la catégorie du meilleur balado d'information</itunes:summary>
+    <item>
+      <title>Rentrée parlementaire à Québec : quelles cartes jouera le PQ?</title>
+      <description>&lt;p&gt;La rentrée parlementaire pourra finalement se mettre en branle à Québec, sans que les 127 personnes élues de l’Assemblée nationale aient à jurer fidélité au roi Charles III.  La saga du serment au roi est loin d’être le seul dossier à avoir perturbé les premières semaines au pouvoir de Paul St-Pierre Plamondon. La correspondante parlementaire Véronique Prince explique comment le gouvernement péquiste s’adapte aux remous actuels.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6108/ca-sexplique-balado-info-alexis-de-lancer/1293012/rentree-parlementaire-a-quebec-quelles-cartes-jouera-le-pq</link>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/e637e0b6-a99a-4f35-b223-8e3c09149f82/2026-11-30_17_30_41_casexplique_0000_master.m3u8" length="18944000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/e637e0b6-a99a-4f35-b223-8e3c09149f82/2026-11-30_17_30_41_casexplique_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:19:44</itunes:duration>
+    </item>
     <item>
       <title>Loi 21 : que retenir du jugement de la Cour suprême?</title>
       <description>&lt;p&gt;La Cour suprême du Canada a validé la quasi-totalité de la Loi sur la laïcité de l’État québécois. En conséquence, les personnes employées par l'État en position d'autorité ne retrouveront pas le droit de porter des signes religieux ostentatoires. Le plus haut tribunal du pays statue également que la disposition de dérogation de la Constitution peut bel et bien être invoquée de manière préventive par les gouvernements provinciaux. Le professeur de droit Louis-Philippe Lampron explique ce qu’il faut retenir de ce jugement historique.&lt;/p&gt;</description>
