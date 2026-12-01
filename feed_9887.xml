@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 30 Nov 2026 19:30:00 +0000</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 19:30:00 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 19:30:00 +0000</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.Aussi sur Tou.tvRetrouvez les produits dérivés de La journée (est encore jeune) ici.</itunes:summary>
+    <item>
+      <title>Mardi 1er déc. 2026 : Suzie Bouchard et Pierre Céré</title>
+      <description>&lt;p&gt;Olivier présente des réactions au recul de la mairesse de Montréal sur la hausse des taxes. Suzie Bouchard dit pourquoi la décision de la Cour suprême sur la loi 21 n’est pas un triomphe. Et Pierre Céré explique pourquoi il est passé du PQ au NPD.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293219/mardi-1er-dec-2026-suzie-bouchard-et-pierre-cere</link>
+      <pubDate>Tue, 01 Dec 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/45c6bbd0-d9ac-45d1-8966-912fefc2eac2/2026-12-01_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8" length="31216000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/45c6bbd0-d9ac-45d1-8966-912fefc2eac2/2026-12-01_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:32:31</itunes:duration>
+    </item>
     <item>
       <title>Lundi 30 nov. 2026 : David Thibodeau et Hugues Sweeney</title>
       <description>&lt;p&gt;Olivier nous fait écouter la musique de l’avocat et ancien rappeur Lawrence David. David Thibodeau explique comment s’acheter une île. Et le PDG de Télé-Québec, Hugues Sweeney, justifie le changement de cap de la chaîne.&lt;/p&gt;</description>
