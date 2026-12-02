@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 01 Dec 2026 19:30:00 +0000</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.Aussi sur Tou.tvRetrouvez les produits dérivés de La journée (est encore jeune) ici.</itunes:summary>
+    <item>
+      <title>Mercredi 2 déc. 2026 : Magali Picard et Justine Philie</title>
+      <description>&lt;p&gt;Justine Philie parle du passé de rappeur de l’avocat Lawrence David. Et Magali Picard défend le salaire des cols bleus et commente la photo des six cols bleus en train de planter un arbre.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293573/mercredi-2-dec-2026-magali-picard-et-justine-philie</link>
+      <pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/d14a64f3-84c0-4bc8-80f6-bc1c0ce13f6e/2026-12-02_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8" length="31952000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/d14a64f3-84c0-4bc8-80f6-bc1c0ce13f6e/2026-12-02_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:33:17</itunes:duration>
+    </item>
     <item>
       <title>Mardi 1er déc. 2026 : Suzie Bouchard et Pierre Céré</title>
       <description>&lt;p&gt;Olivier présente des réactions au recul de la mairesse de Montréal sur la hausse des taxes. Suzie Bouchard dit pourquoi la décision de la Cour suprême sur la loi 21 n’est pas un triomphe. Et Pierre Céré explique pourquoi il est passé du PQ au NPD.&lt;/p&gt;</description>
