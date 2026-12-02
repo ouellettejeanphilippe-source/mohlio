@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6108.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/ca-sexplique-balado-premiere.jpg</url>
       <title>Ça s'explique</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Un sujet, un invité et une quinzaine de minutes pour en jaser. Du mardi au jeudi et le samedi, c'est le rendez-vous matinal que propose Alexis De Lancer. Il va au-delà de la nouvelle pour mieux comprendre les grands enjeux d'actualité.New York Festivals Radio Awards (2024) : finaliste dans la catégorie du meilleur balado d'information</itunes:summary>
+    <item>
+      <title>Hausse des taxes foncières : d’autres solutions en vue?</title>
+      <description>&lt;p&gt;La mairesse de Montréal, Soraya Martinez Ferrada, a suscité tout un tollé en annonçant une hausse marquée des taxes foncières, initialement prévue à 9,8 % puis ramenée à 6,5 %. Confrontées à un « mur budgétaire », plusieurs municipalités québécoises pourraient lui emboîter le pas. Est-ce vraiment la seule issue possible? Le professeur Jean-Philippe Meloche explique les raisons de cette impasse et évalue les différents scénarios d’une sortie de crise.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6108/ca-sexplique-balado-info-alexis-de-lancer/1293282/hausse-taxes-foncieres-montreal-soraya-martinez-ferrada</link>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/1199230f-189a-4bd0-a5f8-a88c5d975fcd/2026-12-01_16_51_00_casexplique_0000_master.m3u8" length="24608000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/1199230f-189a-4bd0-a5f8-a88c5d975fcd/2026-12-01_16_51_00_casexplique_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:25:38</itunes:duration>
+    </item>
     <item>
       <title>Rentrée parlementaire à Québec : quelles cartes jouera le PQ?</title>
       <description>&lt;p&gt;La rentrée parlementaire pourra finalement se mettre en branle à Québec, sans que les 127 personnes élues de l’Assemblée nationale aient à jurer fidélité au roi Charles III. La saga du serment au roi est loin d’être le seul dossier à avoir perturbé les premières semaines au pouvoir de Paul St-Pierre Plamondon. La correspondante parlementaire Véronique Prince explique comment le gouvernement péquiste s’adapte aux remous actuels.&lt;/p&gt;</description>
