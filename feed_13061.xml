@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_13061.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 25 Nov 2026 21:15:00 +0000</pubDate>
-    <lastBuildDate>Wed, 25 Nov 2026 21:15:00 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 20:30:00 +0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/changement-de-ligne-balado-visuel-ohdio-88684.jpg</url>
       <title>Changement de ligne</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/changement-de-ligne-balado-visuel-ohdio-88684.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Changement de ligne</itunes:summary>
+    <item>
+      <title>Un début de saison sans MPP</title>
+      <description>&lt;p&gt;À l'aube de la saison, beaucoup de travail est encore à faire du côté de la Victoire de Montréal. Et dans les questions qui demeurent en suspens, il y a le nombre de joueuses sous contrat de l'équipe, ce qui variera selon la date de retour de la capitaine, Marie-Philip Poulin.&lt;/p&gt;&lt;p&gt;Les Montréalaises comptent aussi sur plusieurs joueuses internationales. Comment fait-on pour fouiller la planète à la recherche de ce genre de pépites?&lt;/p&gt;&lt;p&gt;On a déploré de nombreuses blessures lors des matchs de présaison, et il sera intéressant d’en voir les conséquences en saison.&lt;/p&gt;&lt;p&gt;En conclusion, on scrute l’alignement de la Fleet de Boston, qui se démarque comme l'une des équipes les plus robustes cette année.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/13061/changement-de-ligne/1293657/un-debut-de-saison-sans-mpp</link>
+      <pubDate>Wed, 02 Dec 2026 20:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/7a459cfb-66ec-4ea3-9032-b2a4e24ca506/2026-12-02_15_27_31_changementdeligne_0000_master.m3u8" length="42128000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/7a459cfb-66ec-4ea3-9032-b2a4e24ca506/2026-12-02_15_27_31_changementdeligne_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:43:53</itunes:duration>
+    </item>
     <item>
       <title>De nouvelles leaders pour la Victoire</title>
       <description>&lt;p&gt;Alors que débute le camp d'entraînement de la Victoire, des journalistes ont pu rencontrer pour la première fois les nouvelles joueuses de l’équipe. Il a aussi été possible de discuter avec les vétéranes qui ont pris du galon. Il demeure que l’équipe est toujours à la recherche d'une stabilité en défense, malgré les améliorations à la formation et le déploiement d’une grande force de frappe à l’attaque.&lt;/p&gt;&lt;p&gt;Par ailleurs, on peut se demander pourquoi les matchs préparatoires sont disputés à huis clos.&lt;/p&gt;&lt;p&gt;Et que dire des problèmes financiers du propriétaire de la LPHF, Mark Walter? Ceux-ci pourraient-ils avoir une incidence sur le développement et la survie de la ligue?&lt;/p&gt;</description>
