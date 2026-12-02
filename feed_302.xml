@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 02 Dec 2026 10:06:00 +0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 10:06:00 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 05:06:00 -0500</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:06:00 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/generateur-images/1x1/a-la-une-visuel-moteur-ohdio-gi.jpg</url>
       <title>À la une</title>
@@ -21,13 +21,13 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Mathieu Belhumeur est entouré de ses collaborateurs et collaboratrices pour présenter les principales nouvelles d'ici et d'ailleurs. Le tout sur un ton convivial. Un condensé de l'actualité pour bien démarrer la journée.</itunes:summary>
     <item>
-      <title>Mercredi 2 décembre 2026</title>
-      <description />
+      <title>Une cyberattaque chez Affaires mondiales Canada</title>
+      <description>&lt;p&gt;Le gouvernement du Canada a confirmé avoir été la cible d'une cyberattaque. Les données de plusieurs milliers de personnes et d'organisations ont été compromises et des dizaines de milliers de documents d'Affaires mondiales Canada ont été volés.&lt;/p&gt;</description>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/nouvelles-info-matin-canada-monde-politique/episodes/1242934/mercredi-2-decembre-2026</link>
-      <pubDate>Wed, 02 Dec 2026 10:06:00 +0000</pubDate>
-      <enclosure url="https://rcavmedias-static.akamaized.net/hls/ac8132d4-4d96-4377-ae11-876522333bef/2026-12-02_05_06_00_alaune_0000_master.m3u8" length="22080000" type="audio/mpeg" />
+      <pubDate>Wed, 02 Dec 2026 05:06:00 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/4ec9ca88-c1f6-447d-9003-c47817b714f1/2026-12-02_05_06_00_alaunebaladoexterne_0000.mp3" length="33102367" type="audio/mpeg" />
       <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/ac8132d4-4d96-4377-ae11-876522333bef/2026-12-02_05_06_00_alaune_0000_master.m3u8?v=2</guid>
-      <itunes:duration>00:23:00</itunes:duration>
+      <itunes:duration>00:22:59</itunes:duration>
     </item>
     <item>
       <title>La rentrée à Québec, finalement</title>
