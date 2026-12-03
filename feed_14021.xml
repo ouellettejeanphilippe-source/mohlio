@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 02 Dec 2026 23:30:00 +0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 23:30:00 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 23:30:00 +0000</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L'histoire (est encore jeune)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>L'histoire (est encore jeune)</itunes:summary>
+    <item>
+      <title>3 décembre 1979 : l’ayatollah Khomeini devient guide suprême de l’Iran</title>
+      <description>&lt;p&gt;Grosse nouvelle dans le journal du 3 décembre 1979 : à Manille, aux Philippines, une bagarre est survenue pendant la compétition Miss Gay, la version homosexuelle de Miss Asia, à laquelle participait &lt;q data-attributes="{"lang":{"value":"fr","label":"Français"},"value":{"html":"la crème des homosexuels ","text":"la crème des homosexuels "}}"&gt;&lt;span lang="fr" title="Français"&gt;la crème des homosexuels&lt;/span&gt;&lt;/q&gt;! Le même jour, la Constitution de la République islamique d’Iran entre en vigueur. Nimâ Machouf, qui, à 14 ans, militait dans les rues de Téhéran pour demander le départ du shah d’Iran, se rappelle la révolution iranienne et l’immense déception qui s’est ensuivie. &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292850/3-decembre-1979-layatollah-khomeini-devient-guide-supreme-de-liran</link>
+      <pubDate>Thu, 03 Dec 2026 23:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/e1495950-d135-46d6-ac89-90846cb4652e/2026-11-30_10_58_00_lhistoireestencorejeune_0000_master.m3u8" length="32480000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/e1495950-d135-46d6-ac89-90846cb4652e/2026-11-30_10_58_00_lhistoireestencorejeune_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:33:50</itunes:duration>
+    </item>
     <item>
       <title>2 décembre 1805 : la bataille d’Austerlitz</title>
       <description>&lt;p&gt;Un an jour pour jour après avoir été couronné empereur, Napoléon signe l’un de ses plus grands succès militaires. Martin Laberge, professeur d'histoire des relations internationales, explique comment la victoire des troupes françaises sur l’empire d’Autriche et l’empire russe lors de la bataille d’Austerlitz a amplifié le mythe napoléonien. Jean-Philippe s’intéresse à Maria Callas, l’une des plus grandes chanteuses d’opéra au monde, et Jean-Sébastien pallie le manque d’extraits grâce à son sublime jeu d’acteur.&lt;/p&gt;</description>
