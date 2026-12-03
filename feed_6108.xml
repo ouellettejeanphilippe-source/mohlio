@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6108.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/ca-sexplique-balado-premiere.jpg</url>
       <title>Ça s'explique</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Un sujet, un invité et une quinzaine de minutes pour en jaser. Du mardi au jeudi et le samedi, c'est le rendez-vous matinal que propose Alexis De Lancer. Il va au-delà de la nouvelle pour mieux comprendre les grands enjeux d'actualité.New York Festivals Radio Awards (2024) : finaliste dans la catégorie du meilleur balado d'information</itunes:summary>
+    <item>
+      <title>Montée de la droite : vers où va l’Europe?</title>
+      <description>&lt;p&gt;En Espagne, le Parti socialiste a été chassé du pouvoir après huit ans. Il s’agissait d’un des derniers bastions de la gauche au sein de l’Union européenne (UE). En ce moment, à peine 2 % de la population de l’UE est dirigée par un gouvernement de centre gauche. La professeure Laurie Beaudonnet explique les causes et les conséquences de la montée de la droite sous toutes ses formes en Europe.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6108/ca-sexplique-balado-info-alexis-de-lancer/1293689/montee-de-la-droite-vers-ou-va-leurope</link>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/28b18918-d257-4a5e-8a00-eedef4af0f89/2026-12-02_16_29_00_casexplique_0000_master.m3u8" length="21776000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/28b18918-d257-4a5e-8a00-eedef4af0f89/2026-12-02_16_29_00_casexplique_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:22:41</itunes:duration>
+    </item>
     <item>
       <title>Hausse des taxes foncières : d’autres solutions en vue?</title>
       <description>&lt;p&gt;La mairesse de Montréal, Soraya Martinez Ferrada, a suscité tout un tollé en annonçant une hausse marquée des taxes foncières, initialement prévue à 9,8 % puis ramenée à 6,5 %. Confrontées à un « mur budgétaire », plusieurs municipalités québécoises pourraient lui emboîter le pas. Est-ce vraiment la seule issue possible? Le professeur Jean-Philippe Meloche explique les raisons de cette impasse et évalue les différents scénarios d’une sortie de crise.&lt;/p&gt;</description>
