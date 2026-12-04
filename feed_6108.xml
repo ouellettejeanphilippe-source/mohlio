@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6108.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 05:00:00 -0500</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/ca-sexplique-balado-premiere.jpg</url>
       <title>Ça s'explique</title>
@@ -24,10 +24,10 @@
       <title>Montée de la droite : vers où va l’Europe?</title>
       <description>&lt;p&gt;En Espagne, le Parti socialiste a été chassé du pouvoir après huit ans. Il s’agissait d’un des derniers bastions de la gauche au sein de l’Union européenne (UE). En ce moment, à peine 2 % de la population de l’UE est dirigée par un gouvernement de centre gauche. La professeure Laurie Beaudonnet explique les causes et les conséquences de la montée de la droite sous toutes ses formes en Europe.&lt;/p&gt;</description>
       <link>https://ici.radio-canada.ca/ohdio/balados/6108/ca-sexplique-balado-info-alexis-de-lancer/1293689/montee-de-la-droite-vers-ou-va-leurope</link>
-      <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
-      <enclosure url="https://rcavmedias-static.akamaized.net/hls/28b18918-d257-4a5e-8a00-eedef4af0f89/2026-12-02_16_29_00_casexplique_0000_master.m3u8" length="21776000" type="audio/mpeg" />
+      <pubDate>Thu, 03 Dec 2026 05:00:00 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/2a7562a2-dbf3-48a2-b5e9-9596091f1506/2026-12-03_05_00_00_casexpliquebalado_0000.mp3" length="32835918" type="audio/mpeg" />
       <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/28b18918-d257-4a5e-8a00-eedef4af0f89/2026-12-02_16_29_00_casexplique_0000_master.m3u8?v=2</guid>
-      <itunes:duration>00:22:41</itunes:duration>
+      <itunes:duration>00:22:48</itunes:duration>
     </item>
     <item>
       <title>Hausse des taxes foncières : d’autres solutions en vue?</title>

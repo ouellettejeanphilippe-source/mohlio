@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6104.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 21:00:00 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 21:20:00 +0000</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:20:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/ohdio-balado-visuel-moteur-tellement-hockey-2026.jpeg</url>
       <title>Tellement hockey</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/ohdio-balado-visuel-moteur-tellement-hockey-2026.jpeg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Tellement hockey</itunes:summary>
+    <item>
+      <title>Qui relancera le Canadien?</title>
+      <description>&lt;p&gt;Après une sixième défaite de suite des Canadiens, les supporteurs et les supportrices commencent à montrer des signes d'impatience. Que faut-il faire pour remonter la pente? Est-ce la responsabilité d'un seul joueur? La confiance reviendra-t-elle plutôt grâce à un travail collectif? Par ailleurs, les Red Wings de Détroit ont égalé l'offre hostile du Kraken de Seattle et gardent Simon Edvinsson dans leur giron, mais dans le vestiaire, il faudra réparer les pots cassés. Et est-ce une bonne idée d'ajouter une équipe à la Ligue de hockey junior Maritimes Québec?&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6104/tellement-hockey-martin-leclerc-alexandre-coupal-gascon/1294310/qui-relancera-le-canadien</link>
+      <pubDate>Fri, 04 Dec 2026 21:20:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/44726f91-a665-4bd3-9341-84cca0ec0444/2026-12-04_15_25_40_tellementhockey_0000_master.m3u8" length="56800000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/44726f91-a665-4bd3-9341-84cca0ec0444/2026-12-04_15_25_40_tellementhockey_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:59:10</itunes:duration>
+    </item>
     <item>
       <title>Une bouffée d’espoir malgré la défaite</title>
       <description>&lt;p&gt;Le Canadien a montré des signes vitaux encourageants malgré une défaite lors du match de mardi contre le Mammoth de l’Utah. Le retour de l’ailier Ivan Demidov a insufflé du mouvement en attaque, et la tenue du jeune David Reinbacher a impressionné plusieurs personnes.&lt;/p&gt;&lt;p&gt;Le CH devra bien retrouver le « chemin de la victoire » en dépit des redoutables adversaires qui croiseront sa route lors de la prochaine semaine.&lt;/p&gt;&lt;p&gt;Et on se demande si les jeunes joueurs sont en train de changer la culture des vestiaires de la LNH.&lt;/p&gt;</description>
