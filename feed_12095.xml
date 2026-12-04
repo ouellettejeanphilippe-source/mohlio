@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 13:15:00 +0000</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:15:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Olivier Niquet 24/7 (en jaquette)</itunes:summary>
+    <item>
+      <title>Du tartare à l’hôtel de ville, et une immatriculation pour cycliste</title>
+      <description />
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1294093/du-tartare-a-lhotel-de-ville-et-une-immatriculation-pour-cycliste</link>
+      <pubDate>Fri, 04 Dec 2026 13:15:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/6ea82689-bf41-4941-9272-e6f0c1b403df/2026-12-04_07_57_05_olivierniquet247enjaquetteohdio_0000_master.m3u8" length="25536000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/6ea82689-bf41-4941-9272-e6f0c1b403df/2026-12-04_07_57_05_olivierniquet247enjaquetteohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:26:36</itunes:duration>
+    </item>
     <item>
       <title>Une fausse alerte à l’Université Concordia, et un couple distributeur de noix à la faune de Chicago</title>
       <description />
