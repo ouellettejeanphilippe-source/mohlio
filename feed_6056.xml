@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6056.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 04 Dec 2026 00:06:00 +0000</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 00:06:00 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 12:02:35 -0500</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:02:35 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/moteur-de-recherche-moteur-visuel-externe.jpg</url>
       <title>Moteur de recherche</title>
@@ -20,6 +20,14 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>En plus de Moteur en herbe, Matthieu Dugal et son équipe présentent Moteur de recherche, une émission conviviale axée sur vos questions en matière de consommation, de technologie, de science, d'environnement et de santé, et vous proposent les meilleures réponses.L'émission veut donner un sens au fouillis de liens et de résultats que vos questions génèrent lorsque vous effectuez une recherche sur Internet... parce que les algorithmes nous cachent autant de choses qu'ils nous en montrent.Moteur de recherche vous propose une infolettre remplie de sujets étonnants. Abonnez-vous!Aussi sur Tou.tv</itunes:summary>
+    <item>
+      <title>L’explication de l’hypersensibilité, et la photographie d’exoplanètes</title>
+      <description>&lt;p&gt;Le fonctionnement scientifique de l'hypersensibilité; la couleur systématiquement blanche de la mousse des liquides foncés; la technique pour photographier les exoplanètes près d'étoiles très lumineuses; et le développement d'une nouvelle molécule à l'Université de Sherbrooke.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 12:02:35 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/97f0e7ae-eef4-4d0d-bdc1-8dcdfcfb90eb/2026-12-04_12_02_35_moteurderecherchebalado_0000.mp3" length="78222524" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-download.akamaized.net/mp3/97f0e7ae-eef4-4d0d-bdc1-8dcdfcfb90eb/2026-12-04_12_02_35_moteurderecherchebalado_0000.mp3?v=2</guid>
+      <itunes:duration>00:54:19</itunes:duration>
+    </item>
     <item>
       <title>Jeudi 3 déc. 2026 : La sécurité des réseaux privés virtuels, et le fonctionnement d’une chambre anéchoïque</title>
       <description>&lt;p&gt;Les réseaux privés virtuels (VPN) peu sécuritaires pour la confidentialité des données personnelles; le fonctionnement d'une chambre anéchoïque; l'origine de la tradition d'offrir une bouteille de vin lors d'une invitation; et le mécanisme permettant à certains animaux de voir sous l'eau et sur terre.&lt;/p&gt;</description>
