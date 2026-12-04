@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Thu, 03 Dec 2026 05:06:00 -0500</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 05:06:00 -0500</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 05:06:00 -0500</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:06:00 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/generateur-images/1x1/a-la-une-visuel-moteur-ohdio-gi.jpg</url>
       <title>À la une</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Mathieu Belhumeur est entouré de ses collaborateurs et collaboratrices pour présenter les principales nouvelles d'ici et d'ailleurs. Le tout sur un ton convivial. Un condensé de l'actualité pour bien démarrer la journée.</itunes:summary>
+    <item>
+      <title>C-39 adopté à la Chambre des communes</title>
+      <description>&lt;p&gt;Le projet de loi C-39 a finalement été adopté à la Chambre des Communes. Mark Carney en avait fait une priorité, pour accélérer les grands projets dits d'intérêt national du gouvernement. &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/nouvelles-info-matin-canada-monde-politique/episodes/1242978/vendredi-4-decembre-2026</link>
+      <pubDate>Fri, 04 Dec 2026 05:06:00 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/2e5075b1-882b-4e49-892a-cf1e4ea1ad5c/2026-12-04_05_06_00_alaunebaladoexterne_0000.mp3" length="33104248" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-download.akamaized.net/mp3/2e5075b1-882b-4e49-892a-cf1e4ea1ad5c/2026-12-04_05_06_00_alaunebaladoexterne_0000.mp3?v=2</guid>
+      <itunes:duration>00:22:59</itunes:duration>
+    </item>
     <item>
       <title>La consigne du verre reportée au Québec</title>
       <description>&lt;p&gt;L'élargissement de la consigne aux bouteilles de vin et de spiritueux au Québec, qui devait entrer en vigueur le 1er mars prochain, est repoussé de quatre mois. C'est ce qu'a annoncé le premier ministre Paul St-Pierre Plamondon dans son discours d'ouverture.&lt;/p&gt;</description>
