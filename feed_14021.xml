@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Thu, 03 Dec 2026 23:30:00 +0000</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 23:30:00 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 02:30:00 +0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L'histoire (est encore jeune)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>L'histoire (est encore jeune)</itunes:summary>
+    <item>
+      <title>Le meilleur de la semaine du 30 novembre 2026</title>
+      <description>&lt;p&gt;Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : l’acquisition des Expos de Montréal par Jeffrey Loria, le refus de Rosa Parks de céder sa place dans un autobus, la bataille d’Austerlitz et l’arrivée de l’ayatollah Khomeini comme guide suprême de l’Iran.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294151/le-meilleur-de-la-semaine-du-30-novembre-2026</link>
+      <pubDate>Sat, 05 Dec 2026 02:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/8ff0f078-86cf-4377-ab40-821e98b5f2ee/2026-12-04_10_21_00_lhistoireestencorejeune_0000_master.m3u8" length="84928000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/8ff0f078-86cf-4377-ab40-821e98b5f2ee/2026-12-04_10_21_00_lhistoireestencorejeune_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:28:28</itunes:duration>
+    </item>
     <item>
       <title>3 décembre 1979 : l’ayatollah Khomeini devient guide suprême de l’Iran</title>
       <description>&lt;p&gt;Grosse nouvelle dans le journal du 3 décembre 1979 : à Manille, aux Philippines, une bagarre est survenue pendant la compétition Miss Gay, la version homosexuelle de Miss Asia, à laquelle participait &lt;q data-attributes="{"lang":{"value":"fr","label":"Français"},"value":{"html":"la crème des homosexuels ","text":"la crème des homosexuels "}}"&gt;&lt;span lang="fr" title="Français"&gt;la crème des homosexuels&lt;/span&gt;&lt;/q&gt;! Le même jour, la Constitution de la République islamique d’Iran entre en vigueur. Nimâ Machouf, qui, à 14 ans, militait dans les rues de Téhéran pour demander le départ du shah d’Iran, se rappelle la révolution iranienne et l’immense déception qui s’est ensuivie. &lt;/p&gt;</description>
