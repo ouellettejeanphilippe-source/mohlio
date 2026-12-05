@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6108.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Thu, 03 Dec 2026 05:00:00 -0500</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 05:00:00 -0500</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/ca-sexplique-balado-premiere.jpg</url>
       <title>Ça s'explique</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Un sujet, un invité et une quinzaine de minutes pour en jaser. Du mardi au jeudi et le samedi, c'est le rendez-vous matinal que propose Alexis De Lancer. Il va au-delà de la nouvelle pour mieux comprendre les grands enjeux d'actualité.New York Festivals Radio Awards (2024) : finaliste dans la catégorie du meilleur balado d'information</itunes:summary>
+    <item>
+      <title>Violence faite aux femmes : d’hier à aujourd’hui, quel est le chemin parcouru?</title>
+      <description>&lt;p&gt;Les 12 jours d’action contre la violence faite aux femmes culmineront avec la Journée nationale de commémoration de la tuerie de Polytechnique, le 6 décembre. Si des progrès ont été faits au cours des dernières décennies dans le combat collectif contre la violence faite aux femmes, ces efforts sont loin d’être suffisants. Rachel Chagnon, doyenne de la Faculté de science politique et de droit de l'Université du Québec à Montréal, explique comment ont évolué les lois visant à contrer les violences faites aux femmes.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6108/ca-sexplique-balado-info-alexis-de-lancer/1294320/violence-femmes-journee-nationale-conjugale-sexuelle-psychologique</link>
+      <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/0cb2331c-c1d7-43eb-a3c5-cdeec1c5083c/2026-12-05_08_31_00_casexplique_0000_master.m3u8" length="24784000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/0cb2331c-c1d7-43eb-a3c5-cdeec1c5083c/2026-12-05_08_31_00_casexplique_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:25:49</itunes:duration>
+    </item>
     <item>
       <title>Montée de la droite : vers où va l’Europe?</title>
       <description>&lt;p&gt;En Espagne, le Parti socialiste a été chassé du pouvoir après huit ans. Il s’agissait d’un des derniers bastions de la gauche au sein de l’Union européenne (UE). En ce moment, à peine 2 % de la population de l’UE est dirigée par un gouvernement de centre gauche. La professeure Laurie Beaudonnet explique les causes et les conséquences de la montée de la droite sous toutes ses formes en Europe.&lt;/p&gt;</description>
