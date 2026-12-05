@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 04 Dec 2026 19:30:00 +0000</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.Aussi sur Tou.tvRetrouvez les produits dérivés de La journée (est encore jeune) ici.</itunes:summary>
+    <item>
+      <title>Samedi 5 déc. 2026 : Olivier Niquet en brochette</title>
+      <description>&lt;p&gt;La mairesse de Montréal, Soraya Martinez Ferrada, accuse les anciennes administrations de ne pas avoir assez augmenté les taxes, alors qu’elle promettait l’an dernier à &lt;em&gt;Infoman &lt;/em&gt;de ne jamais utiliser cette excuse. François Lambert dénonce le salaire des employés de la Ville de Montréal qu’il considère comme trop élevé, en expliquant s’être brûlé les foufounes dans des toilettes publiques. Et Éric Duhaime défend le député conservateur Guillaume Langlois, lequel a reçu l’aide de patients en désintox lors de sa campagne électorale. &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1294302/samedi-5-dec-2026-olivier-niquet-en-brochette</link>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/f7a9b555-b54c-4be6-88b8-5b71a0f1b772/2026-12-04_15_40_00_lajourneeestencorejeuneohdio_0000_master.m3u8" length="37600000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/f7a9b555-b54c-4be6-88b8-5b71a0f1b772/2026-12-04_15_40_00_lajourneeestencorejeuneohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:39:10</itunes:duration>
+    </item>
     <item>
       <title>Vendredi 4 déc. 2026 : Paul Journet, Josée Boileau et France Charbonneau</title>
       <description>&lt;p&gt;Olivier nous fait écouter Éric Duhaime, qui défend le député conservateur Guillaume Langlois, lequel a reçu l’aide de patients en désintox lors de sa campagne électorale. Paul Journet et Josée Boileau parlent du controversé projet de loi fédéral C-39. Et l’ancienne juge France Charbonneau se rappelle le procès de Mom Boucher. &lt;/p&gt;</description>
