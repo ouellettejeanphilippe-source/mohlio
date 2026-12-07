@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 04 Dec 2026 05:06:00 -0500</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 05:06:00 -0500</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 05:06:00 -0500</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:06:00 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/generateur-images/1x1/a-la-une-visuel-moteur-ohdio-gi.jpg</url>
       <title>À la une</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Mathieu Belhumeur est entouré de ses collaborateurs et collaboratrices pour présenter les principales nouvelles d'ici et d'ailleurs. Le tout sur un ton convivial. Un condensé de l'actualité pour bien démarrer la journée.</itunes:summary>
+    <item>
+      <title>Jour de vote dans six circonscriptions fédérales</title>
+      <description>&lt;p&gt;Des élections partielles se déroulent lundi dans six circonscriptions au pays. Des électeurs du Québec, de l'Ontario et de la Saskatchewan sont appelés aux urnes pour élire de nouveaux députés à la Chambre des communes. Près de 60 000 d'entre eux ont déjà voté par anticipation.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/nouvelles-info-matin-canada-monde-politique/episodes/1243031/lundi-7-decembre-2026</link>
+      <pubDate>Mon, 07 Dec 2026 05:06:00 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/a1bf4ae9-5fc3-4acc-baf9-813c698886b1/2026-12-07_05_06_00_alaunebaladoexterne_0000.mp3" length="33116786" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-download.akamaized.net/mp3/a1bf4ae9-5fc3-4acc-baf9-813c698886b1/2026-12-07_05_06_00_alaunebaladoexterne_0000.mp3?v=2</guid>
+      <itunes:duration>00:22:59</itunes:duration>
+    </item>
     <item>
       <title>C-39 adopté à la Chambre des communes</title>
       <description>&lt;p&gt;Le projet de loi C-39 a finalement été adopté à la Chambre des Communes. Mark Carney en avait fait une priorité, pour accélérer les grands projets dits d'intérêt national du gouvernement. &lt;/p&gt;</description>
