@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
-    <lastBuildDate>Mon, 07 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Olivier Niquet 24/7 (en jaquette)</itunes:summary>
+    <item>
+      <title>Un château de glace à Montréal, et GardaWorld, un prestataire pour l’ICE</title>
+      <description />
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1294748/un-chateau-de-glace-a-montreal-et-gardaworld-un-prestataire-pour-lice</link>
+      <pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/737cc2c2-3338-42dd-b412-799f85c15a54/2026-12-08_07_50_29_olivierniquet247enjaquetteohdio_0000_master.m3u8" length="23744000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/737cc2c2-3338-42dd-b412-799f85c15a54/2026-12-08_07_50_29_olivierniquet247enjaquetteohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:24:44</itunes:duration>
+    </item>
     <item>
       <title>Le contenu de pet sur Internet, et le retour des Expos</title>
       <description />
