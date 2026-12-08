@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6108.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/ca-sexplique-balado-premiere.jpg</url>
       <title>Ça s'explique</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Un sujet, un invité et une quinzaine de minutes pour en jaser. Du mardi au jeudi et le samedi, c'est le rendez-vous matinal que propose Alexis De Lancer. Il va au-delà de la nouvelle pour mieux comprendre les grands enjeux d'actualité.New York Festivals Radio Awards (2024) : finaliste dans la catégorie du meilleur balado d'information</itunes:summary>
+    <item>
+      <title>Caméras de surveillance : où est le débat public?</title>
+      <description>&lt;p&gt;De discrètes caméras se multiplient dans les rues de grandes villes américaines et provoquent leur lot de controverses. Principalement utilisées par les forces policières pour effectuer la lecture automatique des plaques d’immatriculation, les caméras de l’entreprise Flock alimentent les craintes de surveillance de masse. Le journaliste Charles Séguin décortique le fonctionnement de cette technologie et explique pourquoi certaines personnes réclament un débat public sur son implantation.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6108/ca-sexplique-balado-info-alexis-de-lancer/1294700/cameras-de-surveillance-ou-est-le-debat-public</link>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/48cec312-c175-4d81-86cf-661610398626/2026-12-07_17_47_55_casexplique_0000_master.m3u8" length="17744000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/48cec312-c175-4d81-86cf-661610398626/2026-12-07_17_47_55_casexplique_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:18:29</itunes:duration>
+    </item>
     <item>
       <title>Violence faite aux femmes : d’hier à aujourd’hui, quel est le chemin parcouru?</title>
       <description>&lt;p&gt;Les 12 jours d’action contre la violence faite aux femmes culmineront avec la Journée nationale de commémoration de la tuerie de Polytechnique, le 6 décembre. Si des progrès ont été faits au cours des dernières décennies dans le combat collectif contre la violence faite aux femmes, ces efforts sont loin d’être suffisants. Rachel Chagnon, doyenne de la Faculté de science politique et de droit de l'Université du Québec à Montréal, explique comment ont évolué les lois visant à contrer les violences faites aux femmes.&lt;/p&gt;</description>
