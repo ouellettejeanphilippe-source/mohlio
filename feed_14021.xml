@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 07 Dec 2026 23:30:00 +0000</pubDate>
-    <lastBuildDate>Mon, 07 Dec 2026 23:30:00 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 23:30:00 +0000</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L'histoire (est encore jeune)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>L'histoire (est encore jeune)</itunes:summary>
+    <item>
+      <title>8 décembre 1980 : la mort de John Lennon</title>
+      <description>&lt;p&gt;Vers 22 h 50, le 8 décembre 1980, John Lennon est assassiné devant chez lui, à New York. La professeure de musicologie Vanessa Blais-Tremblay raconte qu’à 40 ans, l’ancien Beatles entamait une nouvelle étape de sa carrière, lui qui venait tout juste de sortir son premier album après cinq ans loin des projecteurs. Jean-Sébastien Girard lit le palpitant journal de sa grand-mère Yvette, qui, le 8 décembre 1984, avait lavé sa vaisselle, et à pareille date un an plus tard, faisait le ménage de sa maison.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294770/8-decembre-1980-la-mort-de-john-lennon</link>
+      <pubDate>Tue, 08 Dec 2026 23:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/01f823a8-943a-4088-89f5-df85f415f73e/2026-12-08_09_38_00_lhistoireestencorejeune_0000_master.m3u8" length="28000000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/01f823a8-943a-4088-89f5-df85f415f73e/2026-12-08_09_38_00_lhistoireestencorejeune_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:29:10</itunes:duration>
+    </item>
     <item>
       <title>7 décembre 1941 : l’attaque de Pearl Harbor</title>
       <description>&lt;p&gt;L’attaque de la base militaire navale américaine de Pearl Harbor est la deuxième attaque la plus meurtrière sur le sol américain après les attentats du 11 septembre. L’historien Sébastien Vincent explique pourquoi le Japon s’en est pris aux États-Unis, et Jean-Sébastien Girard nous lit le journal de sa grand-mère Yvette, qui, le 7 décembre 1983, est allée acheter un cadeau au &lt;q data-attributes="{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;Canadienne Taiyeur &amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;Canadienne Taiyeur &amp;quot;}}"&gt;&lt;span lang="fr" title="Français"&gt;Canadienne Taiyeur&lt;/span&gt;&lt;/q&gt;.&lt;/p&gt;</description>
