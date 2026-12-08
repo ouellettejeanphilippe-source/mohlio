@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 07 Dec 2026 19:30:00 +0000</pubDate>
-    <lastBuildDate>Mon, 07 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 19:30:00 +0000</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.Aussi sur Tou.tvRetrouvez les produits dérivés de La journée (est encore jeune) ici.</itunes:summary>
+    <item>
+      <title>Mardi 8 déc. 2026 : Magali Saint-Vincent, Marie-Ève Rocheleau et Marie-Pier Pagé</title>
+      <description>&lt;p&gt;Olivier nous fait écouter Mario Dumont, qui s’interroge sur le &lt;q data-attributes="{"lang":{"value":"fr","label":"Français"},"value":{"html":"mystère Montréal ","text":"mystère Montréal "}}"&gt;&lt;span lang="fr" title="Français"&gt;mystère Montréal&lt;/span&gt;&lt;/q&gt; au lendemain des élections partielles. Magali Saint-Vincent explique aux hommes le problème avec le Prometrium. Et l’infirmière Marie-Pier Pagé et Marie-Ève Rocheleau parlent de ce médicament hormonal qui suscite de l'inquiétude.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1294926/mardi-8-dec-2026-magali-saint-vincent-marie-eve-rocheleau-et-marie-pier-page</link>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/64744af3-4e83-434d-aa5d-82b6556d0614/2026-12-08_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8" length="35696000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/64744af3-4e83-434d-aa5d-82b6556d0614/2026-12-08_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:37:11</itunes:duration>
+    </item>
     <item>
       <title>Lundi 7 déc. 2026 : Yves Boisvert et Charles-Alexandre Théorêt</title>
       <description>&lt;p&gt;Olivier nous fait écouter un message du maire de Shawinigan au groupe Kiss. Charles-Alexandre Théorêt parle de ringuette. Et Yves Boisvert s’intéresse à GardaWorld, une entreprise de sécurité canadienne qui gère des centres de détention américains controversés de personnes migrantes.&lt;/p&gt;</description>
