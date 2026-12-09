@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 08 Dec 2026 05:06:00 -0500</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 05:06:00 -0500</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 05:06:00 -0500</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:06:00 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/generateur-images/1x1/a-la-une-visuel-moteur-ohdio-gi.jpg</url>
       <title>À la une</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Mathieu Belhumeur est entouré de ses collaborateurs et collaboratrices pour présenter les principales nouvelles d'ici et d'ailleurs. Le tout sur un ton convivial. Un condensé de l'actualité pour bien démarrer la journée.</itunes:summary>
+    <item>
+      <title>Plus de responsabilités pour les pharmaciens</title>
+      <description>&lt;p&gt;À compter d'aujourd'hui, le rôle des pharmaciens dans le réseau de la santé québécois est considérablement élargi. Des changements adoptés il y a deux ans qui visent à améliorer les services de première ligne.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/nouvelles-info-matin-canada-monde-politique/episodes/1243072/mercredi-9-decembre-2026</link>
+      <pubDate>Wed, 09 Dec 2026 05:06:00 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/ebf55fd6-e95f-4c60-8b17-39a34463ccc0/2026-12-09_05_06_00_alaunebaladoexterne_0000.mp3" length="33116786" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-download.akamaized.net/mp3/ebf55fd6-e95f-4c60-8b17-39a34463ccc0/2026-12-09_05_06_00_alaunebaladoexterne_0000.mp3?v=2</guid>
+      <itunes:duration>00:22:59</itunes:duration>
+    </item>
     <item>
       <title>Élections partielles au Canada</title>
       <description>&lt;p&gt;Le Parti libéral du Canada a ravi des châteaux forts, un bloquiste et un conservateur, hier lors des élections partielles qui avaient lieu dans six circonscriptions canadiennes. Le Nouveau Parti démocratique a freiné l'avance des troupes de Mark Carney dans la région de Montréal.&lt;/p&gt;</description>
