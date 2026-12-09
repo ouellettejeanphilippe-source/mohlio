@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_13061.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 02 Dec 2026 20:30:00 +0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 20:30:00 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 20:30:00 +0000</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/changement-de-ligne-balado-visuel-ohdio-88684.jpg</url>
       <title>Changement de ligne</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/changement-de-ligne-balado-visuel-ohdio-88684.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Changement de ligne</itunes:summary>
+    <item>
+      <title>La Victoire de Montréal commence avec force!</title>
+      <description>&lt;p&gt;La saison de la LPHF a été officiellement lancée samedi et la foule était au rendez-vous! La Victoire a remporté son match d'ouverture grâce au brio de la gardienne de but Ann-Renée Desbiens, mais on remarque que la défense devra élever son jeu.&lt;/p&gt;&lt;p&gt;Montréal compose maintenant avec quatre joueuses sur la liste des blessées à long terme.&lt;/p&gt;&lt;p&gt;Ailleurs dans la ligue, les blessures, encore elles, ont marqué la première semaine d'activités, et on s'interroge sur l'utilisation excessive de certaines défenseuses.&lt;/p&gt;&lt;p&gt;On parle aussi des performances qui retiennent l'attention et des opinions controversées des partisans et partisanes!&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/13061/changement-de-ligne/1295216/la-victoire-de-montreal-commence-avec-force</link>
+      <pubDate>Wed, 09 Dec 2026 20:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/7a80dc0e-b6b4-419a-857a-ba279d02381a/2026-12-09_15_05_06_changementdeligne_0000_master.m3u8" length="55024000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/7a80dc0e-b6b4-419a-857a-ba279d02381a/2026-12-09_15_05_06_changementdeligne_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:57:19</itunes:duration>
+    </item>
     <item>
       <title>Un début de saison sans Marie-Philip Poulin</title>
       <description>&lt;p&gt;À l'aube de la saison, beaucoup de travail est encore à faire du côté de la Victoire de Montréal. Et dans les questions qui demeurent en suspens, il y a le nombre de joueuses sous contrat de l'équipe, ce qui variera selon la date de retour de la capitaine, Marie-Philip Poulin.&lt;/p&gt;&lt;p&gt;Les Montréalaises comptent aussi sur plusieurs joueuses internationales. Comment fait-on pour fouiller la planète à la recherche de ce genre de pépites?&lt;/p&gt;&lt;p&gt;On a déploré de nombreuses blessures lors des matchs de présaison, et il sera intéressant d’en voir les conséquences en saison.&lt;/p&gt;&lt;p&gt;En conclusion, on scrute l’alignement de la Fleet de Boston, qui se démarque comme l'une des équipes les plus robustes cette année.&lt;/p&gt;</description>
