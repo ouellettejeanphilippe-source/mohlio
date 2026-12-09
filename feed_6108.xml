@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6108.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 10:00:00 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/ca-sexplique-balado-premiere.jpg</url>
       <title>Ça s'explique</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Un sujet, un invité et une quinzaine de minutes pour en jaser. Du mardi au jeudi et le samedi, c'est le rendez-vous matinal que propose Alexis De Lancer. Il va au-delà de la nouvelle pour mieux comprendre les grands enjeux d'actualité.New York Festivals Radio Awards (2024) : finaliste dans la catégorie du meilleur balado d'information</itunes:summary>
+    <item>
+      <title>Que reste-t-il du leadership de Pierre Poilievre?</title>
+      <description>&lt;p&gt;Certaines défaites font plus mal que d’autres : la perte du château fort conservateur de Brantford–Brant-Sud, en Ontario, au profit du Parti libéral lors des élections partielles fédérales du 7 décembre n’est pas de bon augure pour les troupes de Pierre Poilievre. Son leadership est-il en danger? Le correspondant parlementaire Christian Noël fait le point. &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6108/ca-sexplique-balado-info-alexis-de-lancer/1295009/pierre-poilievre-chef-parti-conservateur-canada-leadership-elections-partielles</link>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/e7207616-be75-4b26-b3e4-624fa01346e5/2026-12-08_17_21_00_casexplique_0000_master.m3u8" length="17280000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/e7207616-be75-4b26-b3e4-624fa01346e5/2026-12-08_17_21_00_casexplique_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:18:00</itunes:duration>
+    </item>
     <item>
       <title>Caméras de surveillance : où est le débat public?</title>
       <description>&lt;p&gt;De discrètes caméras se multiplient dans les rues de grandes villes américaines et provoquent leur lot de controverses. Principalement utilisées par les forces policières pour effectuer la lecture automatique des plaques d’immatriculation, les caméras de l’entreprise Flock alimentent les craintes de surveillance de masse. Le journaliste Charles Séguin décortique le fonctionnement de cette technologie et explique pourquoi certaines personnes réclament un débat public sur son implantation.&lt;/p&gt;</description>
