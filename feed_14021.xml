@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 08 Dec 2026 23:30:00 +0000</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 23:30:00 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 23:30:00 +0000</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L'histoire (est encore jeune)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>L'histoire (est encore jeune)</itunes:summary>
+    <item>
+      <title>9 décembre 2004 : le feu vert de la Cour suprême au mariage gai</title>
+      <description>&lt;p&gt;Dans une décision unanime en 2004, le plus haut tribunal du pays autorise le gouvernement fédéral à légaliser le mariage entre personnes de même sexe. L’historien Jean-Charles Panneton raconte comment le mariage homosexuel s’est inscrit dans la loi, même si le Canada anglais était plus réfractaire à l’autoriser que le Québec. Justine Philie, lesbienne notoire, parle de l’importance du mariage pour les lesbiennes, &lt;q data-attributes="{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;parce qu’il n’y a rien de plus lesbien qu’un mariage &amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;parce qu’il n’y a rien de plus lesbien qu’un mariage &amp;quot;}}"&gt;&lt;span lang="fr" title="Français"&gt;parce qu’il n’y a rien de plus lesbien qu’un mariage&lt;/span&gt;&lt;/q&gt;. &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294773/9-decembre-2004-le-feu-vert-de-la-cour-supreme-au-mariage-gai</link>
+      <pubDate>Wed, 09 Dec 2026 23:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/1d828884-f910-43ec-8018-48ce071d12a1/2026-12-08_09_40_00_lhistoireestencorejeune_0000_master.m3u8" length="30320000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/1d828884-f910-43ec-8018-48ce071d12a1/2026-12-08_09_40_00_lhistoireestencorejeune_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:31:35</itunes:duration>
+    </item>
     <item>
       <title>8 décembre 1980 : la mort de John Lennon</title>
       <description>&lt;p&gt;Vers 22 h 50, le 8 décembre 1980, John Lennon est assassiné devant chez lui, à New York. La professeure de musicologie Vanessa Blais-Tremblay raconte qu’à 40 ans, l’ancien Beatles entamait une nouvelle étape de sa carrière, lui qui venait tout juste de sortir son premier album après cinq ans loin des projecteurs. Jean-Sébastien Girard lit le palpitant journal de sa grand-mère Yvette, qui, le 8 décembre 1984, avait lavé sa vaisselle, et à pareille date un an plus tard, faisait le ménage de sa maison.&lt;/p&gt;</description>
