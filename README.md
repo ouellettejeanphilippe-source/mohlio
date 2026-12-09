@@ -18,7 +18,7 @@ python -m unittest
 ## Journal
 
 <!-- RUN_LOG_START -->
-Last update: 2026-12-09 19:36 UTC
+Last update: 2026-12-09 20:27 UTC
 
 ### Feeds
 
@@ -40,6 +40,7 @@ Last update: 2026-12-09 19:36 UTC
 
 - `betisier`: podcast RSS unavailable (podcast RSS returned no channel)
 - `changement`: podcast RSS unavailable (podcast RSS returned no channel)
+- `changement`: no new episode for the last 2 expected publications
 - `decrypteurs`: podcast RSS unavailable (podcast RSS returned no channel)
 - `evelyne`: podcast RSS unavailable (podcast RSS returned no channel)
 - `histoire`: podcast RSS unavailable (podcast RSS returned no channel)
