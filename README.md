@@ -18,7 +18,7 @@ python -m unittest
 ## Journal
 
 <!-- RUN_LOG_START -->
-Last update: 2026-12-10 10:02 UTC
+Last update: 2026-12-10 10:38 UTC
 
 ### Feeds
 
@@ -34,7 +34,7 @@ Last update: 2026-12-10 10:02 UTC
 - ✅ [niquet](https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml) — 111 episodes, latest 2026-12-09 08:00 ET
 - ✅ [question](https://ouellettejeanphilippe-source.github.io/mohlio/feed_7791.xml) — 65 episodes, latest 2026-12-05 20:00 ET
 - ✅ [recherche](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6056.xml) — 113 episodes, latest 2026-12-09 19:06 ET
-- ✅ [une](https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml) — 412 episodes, latest 2026-12-09 05:06 ET
+- 🆕 [une](https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml) — 413 episodes, latest 2026-12-10 05:06 ET
 
 ### Warnings
 
