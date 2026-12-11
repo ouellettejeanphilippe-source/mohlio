@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Thu, 10 Dec 2026 19:30:00 +0000</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 19:30:00 +0000</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.Aussi sur Tou.tvRetrouvez les produits dérivés de La journée (est encore jeune) ici.</itunes:summary>
+    <item>
+      <title>Vendredi 11 déc. 2026 : Anne-France Goldwater et Pierre Brassard</title>
+      <description>&lt;p&gt;Olivier nous fait écouter les parlementaires à l’Assemblée nationale qui semblent être en rodage. Et Anne-France Goldwater explique que la réforme du droit de la famille est une catastrophe. &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295797/vendredi-11-dec-2026-anne-france-goldwater-et-pierre-brassard</link>
+      <pubDate>Fri, 11 Dec 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/978bbdea-0b35-4207-8bb9-e9045c529acc/2026-12-11_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8" length="28320000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/978bbdea-0b35-4207-8bb9-e9045c529acc/2026-12-11_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:29:30</itunes:duration>
+    </item>
     <item>
       <title>Jeudi 10 déc. 2026 : Nathalie Petrowski, Hugo Dumas et Isabelle Richer</title>
       <description>&lt;p&gt;Isabelle Richer parle du procès de Leonardo Rizutto et de trois autres mafieux, accusés de complot pour meurtres. Nathalie Petrowski critique &lt;em&gt;Une saison brûlante&lt;/em&gt;, de Sarah-Maude Beauchesne. Et Hugo Dumas explique comment reconnaître les meilleurs films quétaines de Noël.&lt;/p&gt;</description>
