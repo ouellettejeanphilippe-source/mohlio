@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 11 Dec 2026 10:06:00 +0000</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 10:06:00 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 05:06:00 -0500</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:06:00 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/generateur-images/1x1/a-la-une-visuel-moteur-ohdio-gi.jpg</url>
       <title>À la une</title>
@@ -21,13 +21,13 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Mathieu Belhumeur est entouré de ses collaborateurs et collaboratrices pour présenter les principales nouvelles d'ici et d'ailleurs. Le tout sur un ton convivial. Un condensé de l'actualité pour bien démarrer la journée.</itunes:summary>
     <item>
-      <title>Vendredi 11 décembre 2026</title>
-      <description />
+      <title>Pas de vente de boissons énergisantes aux moins de 16 ans</title>
+      <description>&lt;p&gt;C'est aujourd'hui qu'entre en vigueur l'interdiction de vendre des boissons énergisantes aux moins de 16 ans au Québec.&lt;/p&gt;</description>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/nouvelles-info-matin-canada-monde-politique/episodes/1243125/vendredi-11-decembre-2026</link>
-      <pubDate>Fri, 11 Dec 2026 10:06:00 +0000</pubDate>
-      <enclosure url="https://rcavmedias-static.akamaized.net/hls/5a82c2e9-bd77-43c1-a04a-e51db1b64d96/2026-12-11_05_06_00_alaune_0000_master.m3u8" length="22080000" type="audio/mpeg" />
+      <pubDate>Fri, 11 Dec 2026 05:06:00 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/4f8355cb-0b45-4f26-b3e9-90737056eedf/2026-12-11_05_06_00_alaunebaladoexterne_0000.mp3" length="33101740" type="audio/mpeg" />
       <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/5a82c2e9-bd77-43c1-a04a-e51db1b64d96/2026-12-11_05_06_00_alaune_0000_master.m3u8?v=2</guid>
-      <itunes:duration>00:23:00</itunes:duration>
+      <itunes:duration>00:22:59</itunes:duration>
     </item>
     <item>
       <title>Mise à jour économique au Québec</title>
