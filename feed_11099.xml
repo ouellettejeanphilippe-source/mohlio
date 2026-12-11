@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_11099.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 04 Dec 2026 17:25:00 +0000</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 17:25:00 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg</url>
       <title>Décrypteurs : le balado</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Décrypteurs : le balado</itunes:summary>
+    <item>
+      <title>Tumbler Ridge : ChatGPT, complice de la tuerie?</title>
+      <description>&lt;p&gt;Les échanges troublants entre la tueuse de Tumbler Ridge et ChatGPT; la multiplication des mécanismes de vérification de l’âge sur le web; l’interdiction des paiements de rançons pour contrer les rançongiciels au Royaume-Uni; et le moteur de recherche actuel de Google en fin de vie.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1295740/tumbler-ridge-chatgpt-complice-de-la-tuerie</link>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/63cc6360-2a1b-48bb-a65e-19185e94f9fc/2026-12-11_10_32_20_decrypteurslebaladoohdio_0000_master.m3u8" length="63424000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/63cc6360-2a1b-48bb-a65e-19185e94f9fc/2026-12-11_10_32_20_decrypteurslebaladoohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:06:04</itunes:duration>
+    </item>
     <item>
       <title>Panique dans le monde de la cybersécurité</title>
       <description>&lt;p&gt;Une cyberattaque assistée par l’IA visant le Canada; la cryptographie prétendument menacée par l’IA; le témoignage de l’entrepreneur Jensen Huang au Congrès; la plateforme Steam inondée de jeux générés par l’IA; &lt;em&gt;Slopaganda, &lt;/em&gt;le mot de l’année du dictionnaire Oxford; et la menace que l’IA fait peser sur l’avenir des mathématiques.&lt;/p&gt;</description>

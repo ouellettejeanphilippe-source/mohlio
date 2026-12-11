@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6056.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 11 Dec 2026 00:06:00 +0000</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 00:06:00 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 10:01:02 -0500</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:01:02 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/moteur-de-recherche-moteur-visuel-externe.jpg</url>
       <title>Moteur de recherche</title>
@@ -20,6 +20,14 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>En plus de Moteur en herbe, Matthieu Dugal et son équipe présentent Moteur de recherche, une émission conviviale axée sur vos questions en matière de consommation, de technologie, de science, d'environnement et de santé, et vous proposent les meilleures réponses.L'émission veut donner un sens au fouillis de liens et de résultats que vos questions génèrent lorsque vous effectuez une recherche sur Internet... parce que les algorithmes nous cachent autant de choses qu'ils nous en montrent.Moteur de recherche vous propose une infolettre remplie de sujets étonnants. Abonnez-vous!Aussi sur Tou.tv</itunes:summary>
+    <item>
+      <title>La fécondation des poules, et le télescope Nancy Grace Roman</title>
+      <description>&lt;p&gt;La professeure Martine Boulianne dévoile tout sur la fécondation des poules; l’astrophysicienne Nathalie Ouellette décrit l’enthousiasme lié à la mise en orbite du télescope Nancy Grace Roman; Gabrielle Anctil vérifie si le fait d’avaler des épées est bon pour santé; et la psychologue Édith Saint-Jean Trudel tente de savoir si la saison de notre naissance influence sur la sensibilité à la dépression saisonnière. &lt;/p&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 10:01:02 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/4b97385a-4748-49b3-86b1-5591be7c56db/2026-12-11_10_01_02_moteurderecherchebalado_0000.mp3" length="76519131" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-download.akamaized.net/mp3/4b97385a-4748-49b3-86b1-5591be7c56db/2026-12-11_10_01_02_moteurderecherchebalado_0000.mp3?v=2</guid>
+      <itunes:duration>00:53:08</itunes:duration>
+    </item>
     <item>
       <title>Jeudi 10 déc. 2026 : La transmission de l’immunité, et les poils sur les grains de beauté</title>
       <description>&lt;p&gt;La transmission de l'immunité de génération en génération; l'absence d'anneau de débris spatiaux autour de la Terre, contrairement à Saturne; la présence de sous-produits toxiques du pétrole dans le bitume; et la pousse de poils au centre de certains grains de beauté.&lt;/p&gt;</description>
