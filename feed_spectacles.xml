@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Spectacles d'humour – OHdio</title>
+    <description>Les spectacles d'humour complets offerts sur OHdio, réunis dans un seul fil.</description>
+    <link>https://ici.radio-canada.ca/ohdio/categories/1011884/humour</link>
+    <language>fr-ca</language>
+    <generator>mohlio</generator>
+    <ttl>15</ttl>
+    <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_spectacles.xml" rel="self" type="application/rss+xml" />
+    <pubDate>Fri, 31 Jul 2026 10:00:00 +0000</pubDate>
+    <lastBuildDate>Fri, 31 Jul 2026 10:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/charles-pellerin-cheveux-au-vent-ohdio-visuel-moteur.jpg</url>
+      <title>Spectacles d'humour – OHdio</title>
+      <link>https://ici.radio-canada.ca/ohdio/categories/1011884/humour</link>
+    </image>
+    <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/charles-pellerin-cheveux-au-vent-ohdio-visuel-moteur.jpg" />
+    <itunes:author>Radio-Canada</itunes:author>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:summary>Les spectacles d'humour complets offerts sur OHdio, réunis dans un seul fil.</itunes:summary>
+    <item>
+      <title>Charles Pellerin : Cheveux au vent</title>
+      <description>&lt;p&gt;À l’été 2021, alors plongé dans une crise existentielle, Charles Pellerin a commencé à perdre ses poils, résultat d’une maladie : l’alopécie universelle. Une maladie sans risque pour sa santé, mais esthétiquement radicale. En quelques mois, il avait une nouvelle tête, un nouveau visage, un nouveau corps et il se cherchait toujours. Il vous raconte cette période de sa vie et ses moments d’adaptations.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/13707/charles-pellerin-cheveux-au-vent/1234901/charles-pellerin-cheveux-au-vent</link>
+      <pubDate>Fri, 31 Jul 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/ca662c56-3cec-4b1e-b55e-d67bb3229ba8/2026-07-06_15_03_17_charlespellerincheveuxauventohdio_0000_01_master.m3u8" length="65232000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/ca662c56-3cec-4b1e-b55e-d67bb3229ba8/2026-07-06_15_03_17_charlespellerincheveuxauventohdio_0000_01_master.m3u8?v=2</guid>
+      <itunes:duration>01:07:57</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/charles-pellerin-cheveux-au-vent-ohdio-visuel-moteur.jpg" />
+    </item>
+    <item>
+      <title>Richardson Zéphir : Zéphir</title>
+      <description>&lt;p&gt;&lt;em&gt;Zéphir&lt;/em&gt; est le premier spectacle solo de Richardson Zéphir. On y retrouve son énergie explosive, ses interprétations bien typées et ses blagues livrées à un rythme effréné. L’humoriste nous entraîne dans un feu roulant de blagues avec ses personnages aux multiples voix, à la fois excentriques et recherchés. Nul ne peut résister à ce charismatique comique, qui offre une performance hilarante!&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/13571/richardson-zephir-zephir/1164453/richardson-zephir-zephir</link>
+      <pubDate>Thu, 23 Apr 2026 18:45:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/6b312524-592c-46de-a417-a9f0b4488e3e/2026-04-15_15_20_00_richardsonzephirspectacleohdio_0000_master.m3u8" length="65712000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/6b312524-592c-46de-a417-a9f0b4488e3e/2026-04-15_15_20_00_richardsonzephirspectacleohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:08:27</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-balado-richardson-zephir-spectacle-humour.jpg" />
+    </item>
+    <item>
+      <title>Guillaume Pineault : Vulnérable</title>
+      <description>&lt;p&gt;Guillaume Pineault ne refait pas la même erreur : il n’y a aucune anecdote de couple dans ce deuxième spectacle solo, une décision prise après sa première tournée durant laquelle il s’est séparé. L’humoriste se confie plutôt sur sa solitude et ses problèmes d'anxiété qu’il tente de vaincre en consultant une psychologue et… en se blottissant sous une couverture lourde.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/13482/guillaume-pineault-vulnerable/1161749/guillaume-pineault-vulnerable</link>
+      <pubDate>Wed, 08 Apr 2026 19:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/f8750105-18cc-4988-8507-18a8c9059bf4/2026-03-31_11_15_00_guillaumepineaultvulnerableohdio_0000_master.m3u8" length="82432000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/f8750105-18cc-4988-8507-18a8c9059bf4/2026-03-31_11_15_00_guillaumepineaultvulnerableohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:25:52</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/guillaume-pineault-vulnerable-visuel-moteur.jpg" />
+    </item>
+    <item>
+      <title>P-O Forget : Live au Club Soda</title>
+      <description>&lt;p&gt;Salué par le critique Dominic Tardif comme « l'un des meilleurs humoristes de la relève au Québec », P.-O. Forget présente son tout premier « 60 minutes ». Capté devant un public conquis au Club Soda, à Montréal, ce spectacle permet de découvrir l’univers de l’humoriste qui rassemble lucidité et folie, et durant lequel le rire devient un véritable exutoire.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/13500/p-o-forget-live-au-club-soda/1159979/p-o-forget-live-au-club-soda</link>
+      <pubDate>Thu, 02 Apr 2026 19:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/b8207373-6453-40d6-a03a-3bbbcc5a4a58/2026-03-25_16_15_04_poforgetliveclubsoda_0000_master.m3u8" length="51440000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/b8207373-6453-40d6-a03a-3bbbcc5a4a58/2026-03-25_16_15_04_poforgetliveclubsoda_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:53:35</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-humour-po-forget-live-club-soda.jpg" />
+    </item>
+    <item>
+      <title>Michelle Desrochers : Pelote</title>
+      <description>&lt;p&gt;Le premier spectacle solo de Michelle Desrochers est fait à 100 % d’humour décomplexé et réconfortant. Comme une veste de laine confectionnée par votre tante, l’humoriste fait du bien, mais elle pique un peu. Michelle maîtrise l’art de vous culbuter avec son sens comique tout en humilité et en chaleur. Littéraire déchue et célibataire éternelle, l’artiste est parfois croustillante, parfois tendre, comme des chips oubliées sur le comptoir.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/13039/michelle-desrochers-pelote/1120463/spectacle-complet-humour-quebec-drole</link>
+      <pubDate>Fri, 07 Nov 2025 11:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/66c0a5e6-3988-466d-adb6-ed8ff9149bc9/2025-10-16_14_00_00_miichelledesrocherspeloteohdio_0000_master.m3u8" length="74704000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/66c0a5e6-3988-466d-adb6-ed8ff9149bc9/2025-10-16_14_00_00_miichelledesrocherspeloteohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:17:49</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-balado-michelle-desrochers-pelote-spectacle-humour.jpg" />
+    </item>
+    <item>
+      <title>Colin Boudrias : Ocytocine</title>
+      <description>&lt;p&gt;Colin Boudrias fait partie d'une famille triparentale : il élève un enfant avec sa copine et sa meilleure amie… Ne vous inquiétez pas, vous trouverez des réponses à vos questions durant le spectacle. L’humoriste parle de sexe, de reproduction et de famille (pas nécessairement dans cet ordre), le tout sur un ton décomplexé et désinvolte.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/12871/colin-boudrias-ocytocine/1098921/spectacle-humour-famille-triparentale-trois-parents</link>
+      <pubDate>Mon, 01 Sep 2025 10:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/6f29ac95-2ffa-4177-9ead-ded175f3fc0f/2025-08-06_14_48_00_colinboudriasocytocineohdio_0000_master.m3u8" length="59984000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/6f29ac95-2ffa-4177-9ead-ded175f3fc0f/2025-08-06_14_48_00_colinboudriasocytocineohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:02:29</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ocytocine-colin-boudrias-spectacle-humour-ohdio-visuel-moteur.jpg" />
+    </item>
+    <item>
+      <title>Jean-Sébastien Girard : Un garçon pas comme les autres</title>
+      <description>&lt;p&gt;C'est l'histoire d'un garçon singulier qui voulait voir son image sur tous les écrans. Un weirdo en permanente, chaussé de bottes blanches ou de souliers fourrés, une superstar de salon qui rêvait de signer des autographes et qui, finalement, se faisait lancer des sandwichs au jambon. C'est l'histoire de son univers pas trop ouaté, entre le restaurant du Zellers et les ruelles de Rosemont, où il a grandi en essayant à la fois de se faire remarquer et de ne pas se faire niaiser. C'est surtout l'histoire d'un garçon qui a fini par grandir et qui a décidé que son univers valait 1000 piastres, que c'est correct de chanter tout le temps quand ce n’est pas le temps, que c'est mieux d'être trop que pas assez, que la vie est courte et qu'il vaut mieux avoir le sens du drame que pas de sens pantoute. C'est l'histoire d'un garçon pas comme les autres.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11935/jean-sebastien-girard-un-garcon-pas-comme-les-autres/945427/spectacle-humour-one-man-show</link>
+      <pubDate>Sun, 01 Sep 2024 10:01:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/3cfaa103-0ceb-4c32-9fd5-a3a896d9defa/2024-09-04_06_01_00_ungarconpaslescommelesautresohdio_0000_master.m3u8" length="71184000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/3cfaa103-0ceb-4c32-9fd5-a3a896d9defa/2024-09-04_06_01_00_ungarconpaslescommelesautresohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:14:09</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/episodique/1x1/ohdio-jean-sebastien-girard-un-garcon-pas-comme-les-autres.jpg" />
+    </item>
+    <item>
+      <title>Les mots d'Yvon Deschamps</title>
+      <description>&lt;p&gt;Considéré comme l'un des plus grands artistes de son siècle, Yvon Deschamps a pavé la voie à d'innombrables humoristes de toutes les générations. L'un d'eux, Philippe-Audrey Larrue-St-Jacques, revisite et nous permet d'écouter ses prises de parole les plus célèbres; « Le bonheur », « Dans ma cour », « La libération de la femme », etc., des monologues qui résonnent encore aujourd'hui.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11898/les-mots-dyvon-deschamps/937315/monologue-numero-compilation-philippe-audrey-larrue-st-jacques</link>
+      <pubDate>Thu, 29 Aug 2024 19:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/e46a9faf-1018-4ed6-9bb0-02c09f5317cc/2024-07-29_15_00_00_lesmotsdyvon_0000_master.m3u8" length="92864000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/e46a9faf-1018-4ed6-9bb0-02c09f5317cc/2024-07-29_15_00_00_lesmotsdyvon_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:36:44</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-balado-les-mots-d-yvon-deschamps-visuel-moteur.jpg" />
+    </item>
+    <item>
+      <title>Philippe-Audrey Larrue-St-Jacques : Hélas, ce n’est qu’un spectacle d’humour</title>
+      <description>&lt;p&gt;Ce premier spectacle solo de Philippe-Audrey Larrue-St-Jacques propose un humour intelligent et différent. Avec ses allures de drôle de dandy, l'humoriste fait des blagues un brin décalées, parfois décapantes, avec le ton pince-sans-rire qu'on lui connait.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11578/philippe-audrey-larrue-st-jacques-helas-ce-nest-quun-spectacle-dhumour/872327/captation-one-man-show-humour</link>
+      <pubDate>Thu, 28 Mar 2024 20:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/ed686d9a-b559-48d2-950e-b90e302fc70c/2024-03-28_15_00_00_helascenestquunspectacledhumour_0000_master.m3u8" length="74272000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/ed686d9a-b559-48d2-950e-b90e302fc70c/2024-03-28_15_00_00_helascenestquunspectacledhumour_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:17:22</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-balado-philippe-audrey-larrue-st-jacques-helas-ce-nest-quun-spectacle-humour.jpg" />
+    </item>
+    <item>
+      <title>Les mots de Sol</title>
+      <description>&lt;p&gt;De ses débuts à l'émission &lt;em&gt;La boîte à surprises&lt;/em&gt;, dans les années 1950, jusqu'à son ultime tournée de spectacles en 2005, Marc Favreau a impressionné petits et grands avec sa façon si particulière de raconter une histoire. Le conteur Fred Pellerin nous fait part du lien très personnel qu'il a développé avec le personnage de Sol. Il nous guide à travers un florilège d'extraits tirés d'une douzaine de numéros captés en spectacle. Car, quoi de mieux que le regard de Sol empreint de poésie pour rire et réfléchir à notre société?&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10713/les-mots-de-sol/719261/conteur-sol-favreau-pellerin-mots-langue-humour</link>
+      <pubDate>Wed, 19 Apr 2023 09:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/9c357de8-a7bf-4ecc-bad7-ad83ed1862b2/2023-04-19_05_00_00_lesmotsdesolohdio_0000_master.m3u8" length="73776000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/9c357de8-a7bf-4ecc-bad7-ad83ed1862b2/2023-04-19_05_00_00_lesmotsdesolohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:16:51</itunes:duration>
+      <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-les-mots-de-sol-visuel-general-spritesheet.jpg" />
+    </item>
+  </channel>
+</rss>

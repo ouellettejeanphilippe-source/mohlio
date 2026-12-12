@@ -15,6 +15,30 @@ python main.py
 python -m unittest
 ```
 
+## Spectacles d'humour
+
+`feed_spectacles.xml` réunit les spectacles d'humour complets d'OHdio. La
+liste vient de `SPECTACLES` dans `main.py`, complétée à chaque exécution par
+les émissions de la catégorie Humour qui ont la forme d'un spectacle : un seul
+épisode d'au moins 50 minutes, plus au besoin une bande-annonce courte.
+
+La plupart de ces spectacles sont réservés au Canada. GitHub Actions tourne aux
+États-Unis : il ajoute ceux qui sont offerts partout et signale les autres dans
+les avertissements ci-dessous. Pour ajouter ces derniers, lancer une fois depuis
+le Canada, puis publier :
+
+```bash
+git pull
+python main.py --shows spectacles
+git add feed_spectacles.xml
+git commit -m "feeds: update spectacles"
+git push
+```
+
+Une fois dans le feed, un spectacle y reste : les exécutions suivantes le
+conservent sans avoir à le résoudre de nouveau. À refaire seulement quand un
+nouveau spectacle réservé au Canada apparaît dans les avertissements.
+
 ## Journal
 
 <!-- RUN_LOG_START -->

@@ -222,6 +222,87 @@ SHOWS_BY_ID = {show.id: show for show in SHOWS}
 
 
 # ---------------------------------------------------------------------------
+# Collections: one feed gathering episodes from many OHdio programs
+# ---------------------------------------------------------------------------
+
+
+@dataclass(frozen=True)
+class Collection:
+    """A feed made of episodes picked from several OHdio programs.
+
+    Programs come from two places: a fixed list, so a program stays in the
+    feed after Radio-Canada drops it from its carousels, and the pages in
+    ``discovery_urls``, so a new one is picked up without touching the code.
+    A discovered program is only kept if ``qualifies`` accepts its episodes.
+    """
+
+    slug: str
+    title: str
+    description: str
+    discovery_urls: tuple[str, ...]
+    programs: tuple[int, ...]
+    # Collections publish at no fixed time and are never watched.
+    schedules: tuple[Schedule, ...] = ()
+
+    @property
+    def id(self) -> str:
+        return self.slug
+
+    def schedule_for(self, moment: datetime) -> None:
+        return None
+
+    @property
+    def filename(self) -> str:
+        return f"feed_{self.slug}.xml"
+
+    @property
+    def feed_url(self) -> str:
+        return f"{PUBLIC_BASE_URL}/{self.filename}"
+
+
+# A recorded stand-up special is published as a program of its own holding
+# the show itself, sometimes with a trailer, an excerpt or a "you may also
+# like" teaser of a minute or two. Series in the same category have many
+# episodes, or several of a similar length, and are left out.
+SPECTACLE_MIN_SECONDS = 50 * 60
+SPECTACLE_EXTRA_MAX_SECONDS = 5 * 60
+SPECTACLE_MAX_EPISODES = 4
+
+SPECTACLES = Collection(
+    slug="spectacles",
+    title="Spectacles d'humour – OHdio",
+    description=(
+        "Les spectacles d'humour complets offerts sur OHdio, réunis dans "
+        "un seul fil."
+    ),
+    discovery_urls=(f"{OHDIO_ROOT}/categories/1011884/humour",),
+    # Found in the Humour category on 2026-12-12.
+    programs=(
+        10186,  # André Sauvé : Ça
+        10187,  # Virginie Fortin : Du bruit dans le cosmos
+        10713,  # Les mots de Sol
+        11578,  # Philippe-Audrey Larrue-St-Jacques : Hélas, ce n'est qu'un spectacle d'humour
+        11898,  # Les mots d'Yvon Deschamps
+        11935,  # Jean-Sébastien Girard : Un garçon pas comme les autres
+        12382,  # Louis-José Houde : Tu n'es pas spécial
+        12815,  # Matthieu Pepper : En attendant la fête au village
+        12871,  # Colin Boudrias : Ocytocine
+        13039,  # Michelle Desrochers : Pelote
+        13481,  # Simon Gouache : Live
+        13482,  # Guillaume Pineault : Vulnérable
+        13500,  # P-O Forget : Live au Club Soda
+        13571,  # Richardson Zéphir : Zéphir
+        13659,  # David Goudreault : En marge du texte
+        13707,  # Charles Pellerin : Cheveux au vent
+        13773,  # Maude Landry : L'involution
+    ),
+)
+
+COLLECTIONS: tuple[Collection, ...] = (SPECTACLES,)
+COLLECTIONS_BY_SLUG = {collection.slug: collection for collection in COLLECTIONS}
+
+
+# ---------------------------------------------------------------------------
 # YouTube-sourced podcast feeds
 # ---------------------------------------------------------------------------
 # Each video is one episode. Enclosures point at the YouTube page itself:
@@ -577,6 +658,9 @@ class Episode:
     link: str = ""
     media_id: str = ""
     origin: str = "existing"
+    # Per-episode artwork. Only set in feeds that gather episodes from
+    # several programs, where the channel image cannot stand for them all.
+    image: str = ""
 
     def aliases(self) -> Iterator[str]:
         """Keys under which this episode can be recognised again."""
@@ -667,6 +751,8 @@ def _merge_into(target: Episode, incoming: Episode) -> None:
         target.link = incoming.link
     if incoming.media_id and not target.media_id:
         target.media_id = incoming.media_id
+    if incoming.image and (at_least_as_authoritative or not target.image):
+        target.image = incoming.image
 
     if incoming.url and _prefer_enclosure(incoming, target):
         target.url = incoming.url
@@ -829,6 +915,7 @@ def read_existing_feed(path: str) -> tuple[ChannelMeta, list[Episode]]:
         if length in (0, 100_000_000):
             length = 0
         guid_element = item.find("guid")
+        item_image = item.find(f"{{{NS['itunes']}}}image")
         episodes.append(
             Episode(
                 guid=_text(guid_element) or url,
@@ -843,6 +930,9 @@ def read_existing_feed(path: str) -> tuple[ChannelMeta, list[Episode]]:
                 mime=(enclosure.get("type") or "audio/mpeg").strip(),
                 link=_text(item.find("link")),
                 origin="existing",
+                image=(item_image.get("href") or "").strip()
+                if item_image is not None
+                else "",
             )
         )
 
@@ -1165,6 +1255,8 @@ def build_feed_xml(show: Show, meta: ChannelMeta, episodes: Sequence[Episode]) -
         duration = format_duration(episode.duration)
         if duration:
             _sub(item, f"{{{NS['itunes']}}}duration", duration)
+        if episode.image:
+            ET.SubElement(item, f"{{{NS['itunes']}}}image", {"href": episode.image})
 
     ET.indent(rss, space="  ")
     body = ET.tostring(rss, encoding="unicode")
@@ -1287,6 +1379,19 @@ def process_show(show: Show, out_dir: str, dry_run: bool = False) -> ShowResult:
         result.warnings.append(f"show page unavailable ({exc})")
         LOG.warning("[%s] show page unavailable: %s", show.id, exc)
 
+    return finish_feed(show, meta, index, known_before, result, path, dry_run)
+
+
+def finish_feed(
+    show: "Show | Collection",
+    meta: ChannelMeta,
+    index: EpisodeIndex,
+    known_before: int,
+    result: ShowResult,
+    path: str,
+    dry_run: bool,
+) -> ShowResult:
+    """Validate the collected episodes and write the feed if it changed."""
     episodes = index.sorted_episodes()
     for episode in episodes:
         if not episode.guid:
@@ -1336,6 +1441,143 @@ def process_show(show: Show, out_dir: str, dry_run: bool = False) -> ShowResult:
         " (updated)" if result.written else " (unchanged)",
     )
     return result
+
+
+_PROGRAM_LINK_RE = re.compile(r"/balados/(\d+)/([a-z0-9-]+)")
+
+
+def discover_programs(urls: Sequence[str]) -> dict[int, str]:
+    """Program ids linked from the given OHdio pages, with their page address.
+
+    A page that cannot be read is skipped: the fixed program list still
+    keeps the feed whole.
+    """
+    found: dict[int, str] = {}
+    for url in urls:
+        try:
+            response = session().get(url, timeout=TIMEOUT)
+            response.raise_for_status()
+        except requests.RequestException as exc:
+            LOG.warning("discovery page %s unavailable: %s", url, exc)
+            continue
+        for program_id, slug in _PROGRAM_LINK_RE.findall(response.text):
+            found.setdefault(int(program_id), f"{OHDIO_ROOT}/balados/{program_id}/{slug}")
+    return found
+
+
+def spectacle_episodes(episodes: Sequence[Episode]) -> list[Episode]:
+    """The recorded show of a stand-up special program, or [] if it is not one.
+
+    One long episode, plus at most a few short extras (trailer, excerpt,
+    teaser). Anything else is a series and is not taken.
+    """
+    if not episodes or len(episodes) > SPECTACLE_MAX_EPISODES:
+        return []
+    long = [ep for ep in episodes if (ep.duration or 0) >= SPECTACLE_MIN_SECONDS]
+    extras = [ep for ep in episodes if ep not in long]
+    if len(long) != 1:
+        return []
+    if any((ep.duration or 0) > SPECTACLE_EXTRA_MAX_SECONDS for ep in extras):
+        return []
+    return long
+
+
+def plain_title(value: str) -> str:
+    """Titles on these pages carry the show name in <em>; apps show it raw."""
+    return _WS_RE.sub(" ", _TAG_RE.sub("", clean_text(value))).strip()
+
+
+def process_collection(
+    collection: Collection, out_dir: str, dry_run: bool = False
+) -> ShowResult:
+    """Build a feed out of the stand-up specials found on OHdio.
+
+    Most specials are only released to Canadian addresses. Run from outside
+    Canada (GitHub's runners are in the United States) those cannot be
+    resolved and are skipped with a warning; once a run from Canada has put
+    them in the feed, they are kept like any other episode already on disk.
+    """
+    result = ShowResult(show=collection)
+    path = os.path.join(out_dir, collection.filename)
+
+    meta, existing = read_existing_feed(path)
+    index = EpisodeIndex()
+    for episode in existing:
+        index.add(episode)
+    known_before = len(index)
+    LOG.info("[%s] %d episode(s) on disk", collection.slug, known_before)
+
+    discovered = discover_programs(collection.discovery_urls)
+    candidates: dict[int, str] = {program: "" for program in collection.programs}
+    for program, url in discovered.items():
+        candidates.setdefault(program, url)
+    # Fixed programs found by discovery reuse its address and save a lookup.
+    for program in collection.programs:
+        candidates[program] = discovered.get(program, "")
+
+    unresolved: list[str] = []
+    programs_kept = 0
+    for program, page_url in sorted(candidates.items()):
+        listed = program in collection.programs
+        source = Show(program, str(program), str(program))
+        try:
+            page_url = page_url or fetch_canonical_url(source)
+            page_episodes, image = fetch_page_episodes(source, page_url)
+        except (requests.RequestException, ValueError, KeyError, json.JSONDecodeError) as exc:
+            if listed:
+                result.warnings.append(f"program {program} unavailable ({exc})")
+            LOG.debug("[%s] program %s unavailable: %s", collection.slug, program, exc)
+            continue
+
+        kept = spectacle_episodes(page_episodes)
+        if not kept:
+            if listed:
+                result.warnings.append(f"program {program} no longer looks like a special")
+            continue
+        programs_kept += 1
+
+        for episode in kept:
+            episode.title = plain_title(episode.title)
+            episode.image = image
+            if index.find(episode) is not None:
+                index.add(episode)
+                continue
+            url, mime = resolve_media_url(episode.media_id)
+            if not url:
+                unresolved.append(episode.title)
+                continue
+            episode.url = url
+            episode.mime = mime
+            episode.guid = f"{url}?v=2"
+            index.add(episode)
+            result.new_episodes += 1
+
+    if not meta.image:
+        # The newest special's artwork, kept from then on: the channel image
+        # does not change each time a special is added.
+        meta.image = next((ep.image for ep in index.sorted_episodes() if ep.image), "")
+
+    LOG.info(
+        "[%s] %d program(s) kept, %d new episode(s), %d unresolved",
+        collection.slug,
+        programs_kept,
+        result.new_episodes,
+        len(unresolved),
+    )
+    if unresolved:
+        result.warnings.append(
+            f"{len(unresolved)} special(s) not resolved, most likely reserved to "
+            "Canada: run `python main.py --shows spectacles` from Canada to add them"
+        )
+        for title in sorted(unresolved):
+            LOG.info("[%s] not resolved: %s", collection.slug, title)
+
+    meta.title = collection.title
+    meta.description = collection.description
+    meta.link = collection.discovery_urls[0] if collection.discovery_urls else ""
+    if not meta.author:
+        meta.author = "Radio-Canada"
+    return finish_feed(collection, meta, index, known_before, result, path, dry_run)
 
 
 def process_youtube_show(
@@ -1793,19 +2035,28 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
 
 
 def select_shows(selector: str) -> list[Show]:
+    return select_feeds(selector)[0]
+
+
+def select_feeds(selector: str) -> tuple[list[Show], list[Collection]]:
+    """Shows and collections named in ``selector``; all of them when empty."""
     if not selector.strip():
-        return list(SHOWS)
+        return list(SHOWS), list(COLLECTIONS)
     wanted = [part.strip() for part in selector.split(",") if part.strip()]
     by_slug = {show.slug: show for show in SHOWS}
-    chosen: list[Show] = []
+    shows: list[Show] = []
+    collections: list[Collection] = []
     for item in wanted:
+        if item in COLLECTIONS_BY_SLUG:
+            collections.append(COLLECTIONS_BY_SLUG[item])
+            continue
         show = by_slug.get(item)
         if show is None and item.isdigit():
             show = SHOWS_BY_ID.get(int(item))
         if show is None:
             raise SystemExit(f"unknown show: {item}")
-        chosen.append(show)
-    return chosen
+        shows.append(show)
+    return shows, collections
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -1816,17 +2067,25 @@ def main(argv: Sequence[str] | None = None) -> int:
         stream=sys.stdout,
     )
 
-    shows = select_shows(args.shows)
-    LOG.info("Updating %d feed(s)...", len(shows))
+    shows, collections = select_feeds(args.shows)
+    LOG.info("Updating %d feed(s)...", len(shows) + len(collections))
     started = time.monotonic()
 
     results_by_slug: dict[str, ShowResult] = {}
-    workers = max(1, min(args.workers, len(shows)))
+    workers = max(1, min(args.workers, len(shows) + len(collections)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
         futures = {
             pool.submit(process_show, show, args.out_dir, args.dry_run): show
             for show in shows
         }
+        futures.update(
+            {
+                pool.submit(
+                    process_collection, collection, args.out_dir, args.dry_run
+                ): collection
+                for collection in collections
+            }
+        )
         for future in concurrent.futures.as_completed(futures):
             show = futures[future]
             try:
