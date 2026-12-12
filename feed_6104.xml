@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6104.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 08 Dec 2026 21:40:00 +0000</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 21:40:00 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 20:50:00 +0000</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:50:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/ohdio-balado-visuel-moteur-tellement-hockey-2026.jpeg</url>
       <title>Tellement hockey</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/ohdio-balado-visuel-moteur-tellement-hockey-2026.jpeg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Tellement hockey</itunes:summary>
+    <item>
+      <title>Rien ne va plus pour le Canadien</title>
+      <description>&lt;p&gt;Après une nouvelle défaite, cette fois contre les Ducks d’Anaheim jeudi, les joueurs du Tricolore ont l’air d’avoir perdu toute leur confiance. Comment reprendre le dessus avec si peu d’éléments encourageants à mettre de l’avant? Une étincelle peut-elle relancer cette jeune équipe?&lt;/p&gt;&lt;p&gt;Les propriétaires de la LNH ont tenu une réunion au sommet jeudi. Il en ressort que les espoirs d'accueillir une nouvelle franchise dans la ligue semblent s'être évaporés. &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6104/tellement-hockey-martin-leclerc-alexandre-coupal-gascon/1295794/rien-ne-va-plus-pour-le-canadien</link>
+      <pubDate>Fri, 11 Dec 2026 20:50:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/d45dac2a-dee2-4da3-bd8f-85cb57df7682/2026-12-11_15_31_32_tellementhockey_0000_master.m3u8" length="46528000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/d45dac2a-dee2-4da3-bd8f-85cb57df7682/2026-12-11_15_31_32_tellementhockey_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:48:28</itunes:duration>
+    </item>
     <item>
       <title>Le Canadien doit s’accrocher</title>
       <description>&lt;p&gt;On le sent, le Canadien est sur le point de débloquer. Le jeu collectif va mieux, les joueurs sont engagés, mais marquer des buts reste difficile et les victoires tardent à venir. Comment faire tourner le vent?&lt;/p&gt;&lt;p&gt;Alors que le mystère plane sur l'état de santé d'Ivan Demidov, des défenseurs s’apprêtent à revenir au jeu. Cette situation aura certainement des répercussions sur le poste de jeunes recrues, dont David Reinbacher, qui a bien joué jusqu'ici. &lt;/p&gt;&lt;p&gt;Pendant ce temps, le jeu inspiré d’Arber Xhekaj complique un peu plus les décisions de l'entraîneur.&lt;/p&gt;&lt;p&gt;Parlant des défenseurs, Cole Hutson, le frère de l'autre, fait des flammèches à ses débuts chez les professionnels, au sein des Capitals de Washington.&lt;/p&gt;</description>
@@ -461,7 +470,8 @@
     </item>
     <item>
       <title>Au voleur!</title>
-      <description>&lt;p&gt;Les Canadiens de Montréal ont eu le dessus sur le Lightning dans un match au cours duquel ils ont été dominés. Au bout du compte, ce sont les Glorieux qui passeront au second tour. Le gardien de but Jakub Dobeš est en train de se révéler comme un homme des grandes occasions. Et maintenant, les jeunes joueurs de Martin St-Louis tournent leur regard vers les Sabres de Buffalo et leur machine offensive.&lt;/p&gt;</description>
+      <description>&lt;p&gt;Les Canadiens de Montréal ont eu le dessus sur le Lightning dans un match au cours duquel ils ont été dominés. Au bout du compte, ce sont les Glorieux qui passeront au second tour. Le gardien de but Jakub Dobeš est en train de se révéler comme un homme des grandes occasions. Et maintenant, les jeunes joueurs de Martin St-Louis tournent leur regard vers les Sabres de Buffalo et leur machine offensive.
+&lt;/p&gt;</description>
       <link>https://ici.radio-canada.ca/ohdio/balados/6104/tellement-hockey-martin-leclerc-alexandre-coupal-gascon/1168207/au-voleur</link>
       <pubDate>Mon, 04 May 2026 10:25:00 +0000</pubDate>
       <enclosure url="https://rcavmedias-static.akamaized.net/hls/ffaa3fde-619c-4b4f-8100-5813c6a4841e/2026-05-04_05_48_27_tellementhockey_0000_master.m3u8" length="49152000" type="audio/mpeg" />
