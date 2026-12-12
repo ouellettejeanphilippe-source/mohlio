@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 11 Dec 2026 19:30:00 +0000</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.Aussi sur Tou.tvRetrouvez les produits dérivés de La journée (est encore jeune) ici.</itunes:summary>
+    <item>
+      <title>Samedi 12 déc. 2026 : Olivier Niquet en brochette</title>
+      <description>&lt;p&gt;Le maire de Shawinigan, Yves Lévesque, s’adresse à Gene Simmons, de Kiss, en se vantant d’être plus &lt;em&gt;badass&lt;/em&gt; que lui. Mark Carney félicite la nouvelle députée libérale Chantal Soucy, qu’il rebaptise &lt;q data-attributes="{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;Sushi &amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;Sushi &amp;quot;}}"&gt;&lt;span lang="fr" title="Français"&gt;Sushi&lt;/span&gt;&lt;/q&gt;. Et un scandale éclate au Centre Bell lorsque deux personnes se chicanent pour un bâton de hockey que Nick Suzuki a donné à la fin du match du Canadien.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295828/samedi-12-dec-2026-olivier-niquet-en-brochette</link>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/31d6f891-c022-450b-bc59-85d4cfd5a08b/2026-12-11_15_18_00_lajourneeestencorejeuneohdio_0000_master.m3u8" length="38224000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/31d6f891-c022-450b-bc59-85d4cfd5a08b/2026-12-11_15_18_00_lajourneeestencorejeuneohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:39:49</itunes:duration>
+    </item>
     <item>
       <title>Vendredi 11 déc. 2026 : Anne-France Goldwater et Pierre Brassard</title>
       <description>&lt;p&gt;Olivier nous fait écouter les parlementaires à l’Assemblée nationale qui semblent être en rodage. Anne-France Goldwater explique que la réforme du droit de la famille est une catastrophe. Et Pierre Brassard a quelques suggestions pour rendre James Bond plus québécois.&lt;/p&gt;</description>
