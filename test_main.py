@@ -11,6 +11,7 @@ import os
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+from unittest import mock
 from datetime import datetime, timedelta, timezone
 
 import main
@@ -854,6 +855,122 @@ class WorkflowScheduleTests(unittest.TestCase):
                 if self.MARGIN <= expected - start <= self.BUDGET:
                     return True
         return False
+
+
+class SpectacleSelectionTests(unittest.TestCase):
+    SHOW = 75 * 60
+
+    def test_one_long_episode_is_a_special(self):
+        kept = main.spectacle_episodes([episode(duration=self.SHOW)])
+        self.assertEqual(len(kept), 1)
+
+    def test_a_trailer_and_a_teaser_are_left_out(self):
+        special = episode(title="Le spectacle", duration=self.SHOW)
+        kept = main.spectacle_episodes(
+            [
+                episode(title="Bande-annonce", duration=60),
+                special,
+                episode(title="Vous avez aimé ce spectacle?", duration=20),
+            ]
+        )
+        self.assertEqual(kept, [special])
+
+    def test_a_short_series_of_long_episodes_is_not_a_special(self):
+        self.assertEqual(
+            main.spectacle_episodes([episode(duration=self.SHOW) for _ in range(3)]),
+            [],
+        )
+
+    def test_a_series_with_a_medium_length_episode_is_not_a_special(self):
+        self.assertEqual(
+            main.spectacle_episodes(
+                [episode(duration=self.SHOW), episode(duration=30 * 60)]
+            ),
+            [],
+        )
+
+    def test_a_long_running_program_is_not_a_special(self):
+        many = [episode(duration=60)] * 10 + [episode(duration=self.SHOW)]
+        self.assertEqual(main.spectacle_episodes(many), [])
+
+    def test_titles_lose_their_markup(self):
+        self.assertEqual(
+            main.plain_title("Louis-José Houde :<em> Tu n’es pas spécial</em>"),
+            "Louis-José Houde : Tu n’es pas spécial",
+        )
+
+    def test_the_collection_is_selected_by_its_slug(self):
+        shows, collections = main.select_feeds("spectacles")
+        self.assertEqual((shows, collections), ([], [main.SPECTACLES]))
+        shows, collections = main.select_feeds("")
+        self.assertIn(main.SPECTACLES, collections)
+        self.assertEqual(shows, list(main.SHOWS))
+
+
+class CollectionTests(unittest.TestCase):
+    """Specials resolved from Canada must survive runs made from elsewhere."""
+
+    COLLECTION = main.Collection(
+        slug="test-spectacles",
+        title="Spectacles",
+        description="Des spectacles",
+        discovery_urls=(),
+        programs=(1, 2),
+    )
+
+    def _page(self, show, url):
+        special = episode(
+            title=f"Artiste {show.id} : <em>Spectacle</em>",
+            duration=75 * 60,
+            link=f"https://ici.radio-canada.ca/ohdio/balados/{show.id}/x/{show.id}00/y",
+            media_id=f"m{show.id}",
+        )
+        return [special], f"https://images.example.com/{show.id}.jpg"
+
+    def _run(self, directory, resolvable):
+        def resolve(media_id):
+            if media_id in resolvable:
+                return f"https://media.example.com/{media_id}.m3u8", "audio/mpeg"
+            return "", ""
+
+        with mock.patch.object(main, "fetch_page_episodes", side_effect=self._page), \
+                mock.patch.object(main, "fetch_canonical_url", return_value="https://x"), \
+                mock.patch.object(main, "resolve_media_url", side_effect=resolve) as calls:
+            result = main.process_collection(self.COLLECTION, directory)
+        return result, calls
+
+    def _items(self, directory):
+        path = os.path.join(directory, self.COLLECTION.filename)
+        return ET.parse(path).getroot().find("channel").findall("item")
+
+    def test_an_unresolved_special_is_skipped_with_a_warning(self):
+        with tempfile.TemporaryDirectory() as directory:
+            result, _ = self._run(directory, resolvable={"m1"})
+            items = self._items(directory)
+        self.assertEqual([item.findtext("title") for item in items], ["Artiste 1 : Spectacle"])
+        self.assertTrue(any("Canada" in warning for warning in result.warnings))
+
+    def test_a_special_added_from_canada_is_kept_by_later_runs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            self._run(directory, resolvable={"m1", "m2"})  # from Canada
+            result, calls = self._run(directory, resolvable=set())  # from GitHub
+            items = self._items(directory)
+        self.assertEqual(len(items), 2)
+        self.assertEqual(result.warnings, [])
+        calls.assert_not_called()
+        self.assertFalse(result.written, "an unchanged run rewrites nothing")
+
+    def test_each_special_carries_its_own_artwork(self):
+        with tempfile.TemporaryDirectory() as directory:
+            self._run(directory, resolvable={"m1", "m2"})
+            images = {
+                item.find(f"{{{main.NS['itunes']}}}image").get("href")
+                for item in self._items(directory)
+            }
+        self.assertEqual(
+            images,
+            {"https://images.example.com/1.jpg", "https://images.example.com/2.jpg"},
+        )
 
 
 if __name__ == "__main__":
