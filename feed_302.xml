@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 11 Dec 2026 05:06:00 -0500</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 05:06:00 -0500</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 05:06:00 -0500</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:06:00 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/generateur-images/1x1/a-la-une-visuel-moteur-ohdio-gi.jpg</url>
       <title>À la une</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Mathieu Belhumeur est entouré de ses collaborateurs et collaboratrices pour présenter les principales nouvelles d'ici et d'ailleurs. Le tout sur un ton convivial. Un condensé de l'actualité pour bien démarrer la journée.</itunes:summary>
+    <item>
+      <title>Vague d'hommages politiques au Canada suite au décès de Paul Martin</title>
+      <description>&lt;p&gt;L’annonce du décès de Paul Martin, à 88 ans, a été faite hier soir par ses trois fils, à la veille du Sommet du G20 en Floride, un forum qu'il a cofondé à la fin des années 1990. Les hommages affluent au pays, à commencer par celui du premier ministre actuel &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/nouvelles-info-matin-canada-monde-politique/episodes/1243182/lundi-14-decembre-2026</link>
+      <pubDate>Mon, 14 Dec 2026 05:06:00 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/0b6011ec-a234-4926-b19a-20a2426714da/2026-12-14_05_06_00_alaunebaladoexterne_0000.mp3" length="33100486" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-download.akamaized.net/mp3/0b6011ec-a234-4926-b19a-20a2426714da/2026-12-14_05_06_00_alaunebaladoexterne_0000.mp3?v=2</guid>
+      <itunes:duration>00:22:59</itunes:duration>
+    </item>
     <item>
       <title>Pas de vente de boissons énergisantes aux moins de 16 ans</title>
       <description>&lt;p&gt;C'est aujourd'hui qu'entre en vigueur l'interdiction de vendre des boissons énergisantes aux moins de 16 ans au Québec.&lt;/p&gt;</description>
