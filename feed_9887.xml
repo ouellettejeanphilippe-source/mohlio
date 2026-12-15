@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 14 Dec 2026 19:30:00 +0000</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.Aussi sur Tou.tvRetrouvez les produits dérivés de La journée (est encore jeune) ici.</itunes:summary>
+    <item>
+      <title>Mardi 15 déc. 2026 : Thomas Juneau et Félix Lemieux</title>
+      <description>&lt;p&gt;Olivier parle du problème de lave-vaisselle à l’hôpital Fleury. Félix Lemieux, remplaçant d’Olivier Niquet à &lt;em&gt;L’histoire (est encore jeune)&lt;/em&gt;, et donc son rival, propose une trêve. Et Thomas Juneau, spécialiste du renseignement et de la sécurité nationale, explique comment fonctionne le recrutement d'espions.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296567/mardi-15-dec-2026-thomas-juneau-et-felix-lemieux</link>
+      <pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/3fe011b1-5340-4137-8ecf-d10ac2287c9f/2026-12-15_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8" length="28320000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/3fe011b1-5340-4137-8ecf-d10ac2287c9f/2026-12-15_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:29:30</itunes:duration>
+    </item>
     <item>
       <title>Lundi 14 déc. 2026 : Simon-Olivier Lorange et Nada Boumeftah</title>
       <description>&lt;p&gt;Olivier nous fait écouter les chefs de parti de l'Assemblée nationale qui s'offrent des cadeaux. Simon-Olivier Lorange nous dit quels cadeaux il offrirait aux joueurs du Canadien de Montréal. Et la députée libérale Nada Boumeftah parle de ses premiers jours en politique et de ses priorités.&lt;/p&gt;</description>
