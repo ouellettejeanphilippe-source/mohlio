@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 15 Dec 2026 10:06:00 +0000</pubDate>
-    <lastBuildDate>Tue, 15 Dec 2026 10:06:00 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 05:06:00 -0500</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:06:00 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/generateur-images/1x1/a-la-une-visuel-moteur-ohdio-gi.jpg</url>
       <title>À la une</title>
@@ -21,13 +21,13 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Mathieu Belhumeur est entouré de ses collaborateurs et collaboratrices pour présenter les principales nouvelles d'ici et d'ailleurs. Le tout sur un ton convivial. Un condensé de l'actualité pour bien démarrer la journée.</itunes:summary>
     <item>
-      <title>Mardi 15 décembre 2026</title>
-      <description />
+      <title>La guerre en Ukraine au menu du G20</title>
+      <description>&lt;p&gt;C'est au club de golf de Donald Trump en Floride que les leaders des grandes puissances sont réunis pour le sommet du G20.&lt;/p&gt;</description>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/nouvelles-info-matin-canada-monde-politique/episodes/1243203/mardi-15-decembre-2026</link>
-      <pubDate>Tue, 15 Dec 2026 10:06:00 +0000</pubDate>
-      <enclosure url="https://rcavmedias-static.akamaized.net/hls/ba51e8fd-76f0-4439-9d14-b198867da847/2026-12-15_05_06_00_alaune_0000_master.m3u8" length="22080000" type="audio/mpeg" />
+      <pubDate>Tue, 15 Dec 2026 05:06:00 -0500</pubDate>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp3/9c73e845-8cd4-41e1-981e-ed1c3f00f95f/2026-12-15_05_06_00_alaunebaladoexterne_0000.mp3" length="33088574" type="audio/mpeg" />
       <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/ba51e8fd-76f0-4439-9d14-b198867da847/2026-12-15_05_06_00_alaune_0000_master.m3u8?v=2</guid>
-      <itunes:duration>00:23:00</itunes:duration>
+      <itunes:duration>00:22:58</itunes:duration>
     </item>
     <item>
       <title>Vague d'hommages politiques au Canada suite au décès de Paul Martin</title>

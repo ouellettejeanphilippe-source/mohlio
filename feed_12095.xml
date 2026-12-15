@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 14 Dec 2026 13:00:00 +0000</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Olivier Niquet 24/7 (en jaquette)</itunes:summary>
+    <item>
+      <title>Les écoles de Montréal bannissent l’argile, et Cnews doit s’excuser en onde</title>
+      <description />
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1296377/les-ecoles-de-montreal-bannissent-largile-et-cnews-doit-sexcuser-en-onde</link>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/c28b3c74-7d05-4afd-8a8f-58895da27cb1/2026-12-15_07_59_10_olivierniquet247enjaquetteohdio_0000_master.m3u8" length="22912000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/c28b3c74-7d05-4afd-8a8f-58895da27cb1/2026-12-15_07_59_10_olivierniquet247enjaquetteohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:23:52</itunes:duration>
+    </item>
     <item>
       <title>La mode des vêtements Arc’teryx, et du sashimi de chevaux canadiens</title>
       <description />

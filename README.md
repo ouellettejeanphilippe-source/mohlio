@@ -42,7 +42,7 @@ nouveau spectacle réservé au Canada apparaît dans les avertissements.
 ## Journal
 
 <!-- RUN_LOG_START -->
-Last update: 2026-12-15 10:38 UTC
+Last update: 2026-12-15 13:29 UTC
 
 ### Feeds
 
@@ -55,9 +55,9 @@ Last update: 2026-12-15 10:38 UTC
 - ✅ [histoire](https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml) — 31 episodes, latest 2026-12-14 18:30 ET
 - ✅ [hockey](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6104.xml) — 78 episodes, latest 2026-12-11 15:50 ET
 - ✅ [journee](https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml) — 131 episodes, latest 2026-12-14 14:30 ET
-- ✅ [niquet](https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml) — 114 episodes, latest 2026-12-14 08:00 ET
+- 🆕 [niquet](https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml) — 115 episodes, latest 2026-12-15 08:00 ET
 - ✅ [question](https://ouellettejeanphilippe-source.github.io/mohlio/feed_7791.xml) — 65 episodes, latest 2026-12-12 13:00 ET
-- 🆕 [recherche](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6056.xml) — 115 episodes, latest 2026-12-11 10:01 ET
+- ✅ [recherche](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6056.xml) — 115 episodes, latest 2026-12-11 10:01 ET
 - ✅ [spectacles](https://ouellettejeanphilippe-source.github.io/mohlio/feed_spectacles.xml) — 10 episodes, latest 2026-07-31 06:00 ET
 - 🆕 [une](https://ouellettejeanphilippe-source.github.io/mohlio/feed_302.xml) — 416 episodes, latest 2026-12-15 05:06 ET
 
