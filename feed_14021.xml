@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 14 Dec 2026 23:30:00 +0000</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 23:30:00 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L'histoire (est encore jeune)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>L'histoire (est encore jeune)</itunes:summary>
+    <item>
+      <title>15 décembre 2000 : la fermeture de la centrale nucléaire de Tchernobyl</title>
+      <description>&lt;p&gt;Quatorze ans après l’explosion à Tchernobyl, survenue le 26 avril 1986, la centrale nucléaire ferme ses portes, le 15 décembre 2000. Guy Marleau, professeur en génie physique et nucléaire, explique pourquoi les trois réacteurs restants ont continué de fonctionner malgré la catastrophe. Camille Laurin-Desjardins s’intéresse de son côté à la théorie du complot qui émerge à la mort de Walt Disney, le 15 décembre 1966.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296061/15-decembre-2000-la-fermeture-de-la-centrale-nucleaire-de-tchernobyl</link>
+      <pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/6df69dae-f7d7-4ab4-848a-c40c5765ad91/2026-12-14_09_25_00_lhistoireestencorejeune_0000_master.m3u8" length="29840000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/6df69dae-f7d7-4ab4-848a-c40c5765ad91/2026-12-14_09_25_00_lhistoireestencorejeune_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:31:05</itunes:duration>
+    </item>
     <item>
       <title>14 décembre 1582 : l’adoption du calendrier grégorien</title>
       <description>&lt;p&gt;À l’automne 1582, le pape Grégoire XIII instaure, dans les pays catholiques en Europe, le calendrier que l’on connaît aujourd’hui. La doctorante en histoire Ariane Godbout explique pourquoi le calendrier julien, introduit par Jules César, a été abandonné au profit du calendrier grégorien. Lors de ce changement, la France se couche le 9 décembre et se réveille… le 20 décembre! De son côté, Jérôme Arsenault s’intéresse à Nostradamus, né le 14 décembre 1503, célèbre pour ses prédictions. &lt;/p&gt;</description>
