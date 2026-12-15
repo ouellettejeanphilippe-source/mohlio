@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Sat, 12 Dec 2026 02:30:00 +0000</pubDate>
-    <lastBuildDate>Sat, 12 Dec 2026 02:30:00 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 23:30:00 +0000</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L'histoire (est encore jeune)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>L'histoire (est encore jeune)</itunes:summary>
+    <item>
+      <title>14 décembre 1582 : l’adoption du calendrier grégorien</title>
+      <description>&lt;p&gt;À l’automne 1582, le pape Grégoire XIII instaure, dans les pays catholiques en Europe, le calendrier que l’on connaît aujourd’hui. La doctorante en histoire Ariane Godbout explique pourquoi le calendrier julien, introduit par Jules César, a été abandonné au profit du calendrier grégorien. Lors de ce changement, la France se couche le 9 décembre et se réveille… le 20 décembre! De son côté, Jérôme Arsenault s’intéresse à Nostradamus, né le 14 décembre 1503, célèbre pour ses prédictions. &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1295574/14-decembre-1582-ladoption-du-calendrier-gregorien</link>
+      <pubDate>Mon, 14 Dec 2026 23:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/e5f92d57-3ad8-444d-8b39-d81e8c54dc58/2026-12-10_16_15_00_lhistoireestencorejeune_0000_master.m3u8" length="27520000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/e5f92d57-3ad8-444d-8b39-d81e8c54dc58/2026-12-10_16_15_00_lhistoireestencorejeune_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:28:40</itunes:duration>
+    </item>
     <item>
       <title>Le meilleur de la semaine du 7 décembre 2026</title>
       <description>&lt;p&gt;Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : l’attaque de Pearl Harbor, la mort de John Lennon, le feu vert de la Cour suprême au mariage gai et le premier feu de circulation.&lt;/p&gt;</description>
