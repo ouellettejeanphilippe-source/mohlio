@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
-    <lastBuildDate>Tue, 15 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 19:30:00 +0000</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.Aussi sur Tou.tvRetrouvez les produits dérivés de La journée (est encore jeune) ici.</itunes:summary>
+    <item>
+      <title>Mercredi 16 déc. 2026 : Jean-Sébastien Girard, Paul Journet, Josée Boileau et Raymond Chrétien</title>
+      <description>&lt;p&gt;Paul Journet et Josée Boileau commentent les révélations sur la ministre Anne Nguyen et le président de l’Assemblée nationale, Jean-François Arsenault. Et l’ex-diplomate Raymond Chrétien parle du G20.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296947/mercredi-16-dec-2026-jean-sebastien-girard-paul-journet-josee-boileau-et-raymond-chretien</link>
+      <pubDate>Wed, 16 Dec 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/709237ac-2a6d-4649-bb7c-0b898d6a5135/2026-12-16_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8" length="31888000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/709237ac-2a6d-4649-bb7c-0b898d6a5135/2026-12-16_14_30_00_lajourneeestencorejeuneohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:33:13</itunes:duration>
+    </item>
     <item>
       <title>Mardi 15 déc. 2026 : Thomas Juneau et Félix Lemieux</title>
       <description>&lt;p&gt;Olivier parle du problème de lave-vaisselle à l’hôpital Fleury. Félix Lemieux, remplaçant d’Olivier Niquet à &lt;em&gt;L’histoire (est encore jeune)&lt;/em&gt;, et donc son rival, propose une trêve. Et Thomas Juneau, spécialiste du renseignement et de la sécurité nationale, explique comment fonctionne le recrutement d'espions.&lt;/p&gt;</description>
