@@ -42,7 +42,7 @@ nouveau spectacle réservé au Canada apparaît dans les avertissements.
 ## Journal
 
 <!-- RUN_LOG_START -->
-Last update: 2026-12-15 23:30 UTC
+Last update: 2026-12-16 02:02 UTC
 
 ### Feeds
 
@@ -70,5 +70,6 @@ Last update: 2026-12-15 23:30 UTC
 - `histoire`: podcast RSS unavailable (podcast RSS returned no channel)
 - `hockey`: podcast RSS unavailable (podcast RSS returned no channel)
 - `niquet`: podcast RSS unavailable (podcast RSS returned no channel)
+- `recherche`: no new episode for the last 2 expected publications
 - `spectacles`: 7 special(s) not resolved, most likely reserved to Canada: run `python main.py --shows spectacles` from Canada to add them
 <!-- RUN_LOG_END -->
