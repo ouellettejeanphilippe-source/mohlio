@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
-    <lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Olivier Niquet 24/7 (en jaquette)</itunes:summary>
+    <item>
+      <title>Les diplômes de la ministre Anne Nguyen, et l’IA dans les thèses de doctorat</title>
+      <description />
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1296792/les-diplomes-de-la-ministre-anne-nguyen-et-lia-dans-les-theses-de-doctorat</link>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/0d4d6ea4-2230-4f4c-bba7-e3b92f13f6c7/2026-12-16_07_55_18_olivierniquet247enjaquetteohdio_0000_master.m3u8" length="27136000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/0d4d6ea4-2230-4f4c-bba7-e3b92f13f6c7/2026-12-16_07_55_18_olivierniquet247enjaquetteohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:28:16</itunes:duration>
+    </item>
     <item>
       <title>Les écoles de Montréal bannissent l’argile, et CNews doit s’excuser en ondes</title>
       <description />
