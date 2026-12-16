@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
-    <lastBuildDate>Tue, 15 Dec 2026 23:30:00 +0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 23:30:00 +0000</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L'histoire (est encore jeune)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>L'histoire (est encore jeune)</itunes:summary>
+    <item>
+      <title>16 décembre 1773 : le Boston Tea Party</title>
+      <description>&lt;p&gt;Une demi-chopine de crème fraîche, une cuillère à café de miel et une de sel, et de la fleur de farine : voilà le remède pour guérir du cancer au 18e siècle en France, selon la &lt;em&gt;Gazette d’agriculture, commerce, arts et finances&lt;/em&gt;! Le professeur d’histoire Marc-André Larocque raconte l’un des mythes fondateurs des États-Unis, lorsqu’une soixantaine de rebelles américains ont jeté 45 tonnes de thé dans le port de Boston pour protester contre la hausse de la taxe sur le thé de l’Angleterre.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296063/16-decembre-1773-le-boston-tea-party</link>
+      <pubDate>Wed, 16 Dec 2026 23:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/0e406ea0-1b9e-4c1a-b6f3-cb2c3de3ba4a/2026-12-14_09_28_00_lhistoireestencorejeune_0000_master.m3u8" length="33200000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/0e406ea0-1b9e-4c1a-b6f3-cb2c3de3ba4a/2026-12-14_09_28_00_lhistoireestencorejeune_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:34:35</itunes:duration>
+    </item>
     <item>
       <title>15 décembre 2000 : la fermeture de la centrale nucléaire de Tchernobyl</title>
       <description>&lt;p&gt;Quatorze ans après l’explosion à Tchernobyl, survenue le 26 avril 1986, la centrale nucléaire ferme ses portes, le 15 décembre 2000. Guy Marleau, professeur en génie physique et nucléaire, explique pourquoi les trois réacteurs restants ont continué de fonctionner malgré la catastrophe. Camille Laurin-Desjardins s’intéresse de son côté à la théorie du complot qui émerge à la mort de Walt Disney, le 15 décembre 1966.&lt;/p&gt;</description>
