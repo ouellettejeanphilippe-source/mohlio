@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_11099.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 17:00:00 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 16:35:00 +0000</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:35:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg</url>
       <title>Décrypteurs : le balado</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Décrypteurs : le balado</itunes:summary>
+    <item>
+      <title>&lt;strong&gt;Alerte aux cybermenaces&lt;/strong&gt;</title>
+      <description>&lt;p&gt;Le portrait inquiétant des cybermenaces visant le Canada; la mise en garde de chefs d’État contre une catastrophe imminente causée par l’IA; la formation de littératie en IA offerte par Ottawa suivie par Nicholas; l’adoption du projet de loi C-22; la majorité des mémoires et des thèses rédigées avec l’IA au Québec.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1297447/alerte-aux-cybermenaces</link>
+      <pubDate>Fri, 18 Dec 2026 16:35:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/a9384864-14c8-48a6-ab1b-7f23a112cf34/2026-12-18_10_49_27_decrypteurslebaladoohdio_0000_master.m3u8" length="63824000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/a9384864-14c8-48a6-ab1b-7f23a112cf34/2026-12-18_10_49_27_decrypteurslebaladoohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:06:29</itunes:duration>
+    </item>
     <item>
       <title>Tumbler Ridge : ChatGPT, complice de la tuerie?</title>
       <description>&lt;p&gt;Les échanges troublants entre la tueuse de Tumbler Ridge et ChatGPT; la multiplication des mécanismes de vérification de l’âge sur le web; l’interdiction des paiements de rançons pour contrer les rançongiciels au Royaume-Uni; et le moteur de recherche actuel de Google en fin de vie.&lt;/p&gt;</description>
