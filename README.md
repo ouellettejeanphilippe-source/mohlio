@@ -67,8 +67,10 @@ Last update: 2026-12-19 19:49 UTC
 - `changement`: podcast RSS unavailable (podcast RSS returned no channel)
 - `decrypteurs`: podcast RSS unavailable (podcast RSS returned no channel)
 - `evelyne`: podcast RSS unavailable (podcast RSS returned no channel)
+- `explique`: no new episode for the last 3 expected publications
 - `histoire`: podcast RSS unavailable (podcast RSS returned no channel)
 - `hockey`: podcast RSS unavailable (podcast RSS returned no channel)
 - `niquet`: podcast RSS unavailable (podcast RSS returned no channel)
+- `recherche`: no new episode for the last 3 expected publications
 - `spectacles`: 7 special(s) not resolved, most likely reserved to Canada: run `python main.py --shows spectacles` from Canada to add them
 <!-- RUN_LOG_END -->
