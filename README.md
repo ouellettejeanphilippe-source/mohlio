@@ -42,7 +42,7 @@ nouveau spectacle réservé au Canada apparaît dans les avertissements.
 ## Journal
 
 <!-- RUN_LOG_START -->
-Last update: 2026-12-18 21:19 UTC
+Last update: 2026-12-19 09:04 UTC
 
 ### Feeds
 
@@ -52,8 +52,8 @@ Last update: 2026-12-18 21:19 UTC
 - ✅ [evelyne](https://ouellettejeanphilippe-source.github.io/mohlio/feed_14015.xml) — 19 episodes, latest 2026-11-23 16:30 ET
 - ✅ [explique](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6108.xml) — 104 episodes, latest 2026-12-12 06:00 ET
 - ✅ [gtav](https://ouellettejeanphilippe-source.github.io/mohlio/feed_yt_gtav.xml) — 20 episodes, latest unknown
-- ✅ [histoire](https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml) — 34 episodes, latest 2026-12-17 18:30 ET
-- 🆕 [hockey](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6104.xml) — 80 episodes, latest 2026-12-18 15:30 ET
+- 🆕 [histoire](https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml) — 35 episodes, latest 2026-12-18 21:30 ET
+- ✅ [hockey](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6104.xml) — 80 episodes, latest 2026-12-18 15:30 ET
 - ✅ [journee](https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml) — 135 episodes, latest 2026-12-18 14:30 ET
 - ✅ [niquet](https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml) — 117 episodes, latest 2026-12-17 08:00 ET
 - ✅ [question](https://ouellettejeanphilippe-source.github.io/mohlio/feed_7791.xml) — 66 episodes, latest 2026-12-12 20:00 ET
@@ -67,10 +67,8 @@ Last update: 2026-12-18 21:19 UTC
 - `changement`: podcast RSS unavailable (podcast RSS returned no channel)
 - `decrypteurs`: podcast RSS unavailable (podcast RSS returned no channel)
 - `evelyne`: podcast RSS unavailable (podcast RSS returned no channel)
-- `explique`: no new episode for the last 3 expected publications
 - `histoire`: podcast RSS unavailable (podcast RSS returned no channel)
 - `hockey`: podcast RSS unavailable (podcast RSS returned no channel)
 - `niquet`: podcast RSS unavailable (podcast RSS returned no channel)
-- `recherche`: no new episode for the last 3 expected publications
 - `spectacles`: 7 special(s) not resolved, most likely reserved to Canada: run `python main.py --shows spectacles` from Canada to add them
 <!-- RUN_LOG_END -->
