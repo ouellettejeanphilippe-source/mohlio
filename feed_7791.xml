@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_7791.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Sat, 12 Dec 2026 20:00:00 -0500</pubDate>
-    <lastBuildDate>Sat, 12 Dec 2026 20:00:00 -0500</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/pouvez-vous-repeter-la-question.jpg</url>
       <title>Pouvez-vous répéter la question?</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Entouré de trois panélistes à la langue bien pendue, Pierre Brassard revisite l'actualité et se fait un malin plaisir à passer les nouvelles de la semaine à la moulinette de son humour unique et décalé. C'est aussi une occasion pour les auditeurs de mesurer leurs connaissances à celles des participants!</itunes:summary>
+    <item>
+      <title>&lt;em&gt;Dunesday&lt;/em&gt;, et un petit chat roux</title>
+      <description>&lt;p&gt;Cette semaine, Pierre Brassard reçoit Nicolas Ouellet, Chanel Mings et Chloée Deblois, qui doivent répondre à des questions sur : le G20 organisé par Donald Trump, le départ de Paul Martin, l’échange de cadeaux à l’Assemblée nationale, une mystérieuse expérience parisienne, la consommation du comédien Mathieu Kassovitz, notre Denis Villeneuve national et Zeus le petit chat roux.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/7791/humour-quiz-jeu-pierre-brassard/1297698/dunesday-et-un-petit-chat-roux</link>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/b2e0b230-219e-4423-97da-39255cb3fc17/2026-12-19_11_37_00_repeterlaquestionwweb_0000_master.m3u8" length="51104000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/b2e0b230-219e-4423-97da-39255cb3fc17/2026-12-19_11_37_00_repeterlaquestionwweb_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:53:14</itunes:duration>
+    </item>
     <item>
       <title>Les pets de chevaux et la bière à l’IA</title>
       <description>&lt;p&gt;Cette semaine, Pierre Brassard reçoit Suzie Bouchard, Irdens Exantus et Christian Bégin, qui doivent répondre à des questions sur : le remède de Michelle Obama contre le vieillissement de Jennifer Lopez, un joueur de hockey qui doute de l’alunissage, de la bière sans alcool concoctée par l’intelligence artificielle, l’interdiction des boissons énergisantes, les pets carburants des chevaux, la nouvelle vie texane de Joey le kangourou, et les codes QR coquins de Xerox.&lt;/p&gt;</description>
