@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6104.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 18 Dec 2026 20:30:00 +0000</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 20:30:00 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 20:45:00 +0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:45:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/ohdio-balado-visuel-moteur-tellement-hockey-2026.jpeg</url>
       <title>Tellement hockey</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/ohdio-balado-visuel-moteur-tellement-hockey-2026.jpeg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Tellement hockey</itunes:summary>
+    <item>
+      <title>Dylan Larkin répond aux attentes</title>
+      <description>&lt;p&gt;Depuis son arrivée chez le Canadien, les performances du joueur de centre Dylan Larkin donnent raison aux dirigeants de l’équipe qui ont payé un fort prix pour l’acquérir. Contre le Wild du Minnesota, cette semaine, l’attaquant américain a inscrit un superbe but gagnant face à l’une des équipes qui espéraient initialement l’acquérir.&lt;/p&gt;&lt;p&gt;À Toronto, la déroute des Leafs se poursuit et la tension monte entre l’entraîneur-chef Jim Hiller et ses joueurs.&lt;/p&gt;&lt;p&gt;Et on évoque le décès d’Antti Niemi, ancien gardien du Tricolore et champion de la Coupe Stanley, qui vient bouleverser le monde du hockey.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6104/tellement-hockey-martin-leclerc-alexandre-coupal-gascon/1298988/dylan-larkin-repond-aux-attentes</link>
+      <pubDate>Tue, 22 Dec 2026 20:45:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/e3791686-addd-40e0-b891-0519a46767ea/2026-12-22_15_03_55_tellementhockey_0000_master.m3u8" length="57984000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/e3791686-addd-40e0-b891-0519a46767ea/2026-12-22_15_03_55_tellementhockey_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:00:24</itunes:duration>
+    </item>
     <item>
       <title>À quand une vraie méritocratie chez le Canadien?</title>
       <description>&lt;p&gt;On le sent, le retour des blessés Kreider, Demidov et Guhle va causer des chamboulements chez le Canadien. Certains de leurs coéquipiers devront visiter la passerelle de la presse, tandis que d'autres prendront la ligne orange du métro pour aboutir à Laval. Mais, outre les soucis administratifs, la qualité du jeu des joueurs devrait primer sur leurs états de service.&lt;/p&gt;&lt;p&gt;Toujours sans réponse sur l'avenir de Quinn Hughes, le Wild du Minnesota continue à subir le supplice de la goutte. Leur directeur général, Bill Guerin, pourrait-il perdre patience?&lt;/p&gt;&lt;p&gt;Et une nouvelle loi américaine pourrait bouleverser le rapport de force entre les universités américaines et les ligues de hockey junior canadiennes.&lt;/p&gt;</description>
