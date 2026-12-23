@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_13061.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 16 Dec 2026 20:20:00 +0000</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 20:20:00 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 21:00:00 +0000</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/changement-de-ligne-balado-visuel-ohdio-88684.jpg</url>
       <title>Changement de ligne</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/changement-de-ligne-balado-visuel-ohdio-88684.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Changement de ligne</itunes:summary>
+    <item>
+      <title>La Victoire est battable!</title>
+      <description>&lt;p&gt;La Victoire connaît une semaine difficile : la défense et l’indiscipline sont au cœur des discussions. Est-ce déjà le temps de brasser les trios? On parle de la Loi sur la protection du sport universitaire, qui pourrait limiter à 20 % le taux d'athlètes étrangers dans les équipes universitaires américaines. Finalement, Noël s'invite au balado : on distribue nos prix des lutines 2026! Qui est VOTRE lutine superstar cette année?&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/13061/changement-de-ligne/1299258/la-victoire-est-battable</link>
+      <pubDate>Wed, 23 Dec 2026 21:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/6860974f-20ee-4d27-93eb-d93c25993ea3/2026-12-23_15_50_57_changementdeligne_0000_master.m3u8" length="65344000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/6860974f-20ee-4d27-93eb-d93c25993ea3/2026-12-23_15_50_57_changementdeligne_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:08:04</itunes:duration>
+    </item>
     <item>
       <title>La Victoire est imbattable</title>
       <description>&lt;p&gt;La Victoire de Montréal connaît un début de saison canon, ayant remporté ses deux premiers matchs, et n'a toujours pas accordé de but. Comment continuer sur cette lancée? L’ancienne des Stingers Jessymaude Drapeau s'amène avec l'équipe, après un début de saison mouvementé. Ailleurs dans la ligue, un geste inacceptable a mené à une importante suspension. Et l'engouement du public pour la LPHF ne s'essouffle pas.&lt;/p&gt;</description>
