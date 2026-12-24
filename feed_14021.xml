@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Sat, 19 Dec 2026 02:30:00 +0000</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 02:30:00 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 20:30:00 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L'histoire (est encore jeune)</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>L'histoire (est encore jeune)</itunes:summary>
+    <item>
+      <title>24 décembre 1781 : le premier sapin décoré en Amérique du Nord</title>
+      <description>&lt;p&gt;À Vienne, le 24 décembre 1781, Mozart et Clementi s’affrontent lors d’un duel de piano organisé par l’empereur Joseph II. C’est aussi ce jour-là qu’un sapin aurait été décoré pour la première fois en Amérique du Nord, à… Sorel! L’historienne Marie-Eve Ouellet explique d’où vient cette tradition, et David Thibodeau rend hommage à Tarzan &lt;q data-attributes="{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;La Bottine&amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;La Bottine&amp;quot;}}"&gt;&lt;span lang="fr" title="Français"&gt;La Bottine&lt;/span&gt;&lt;/q&gt; Tyler et à Pierre &lt;q data-attributes="{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;Mad Dog&amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;Mad Dog&amp;quot;}}"&gt;&lt;span lang="fr" title="Français"&gt;Mad Dog&lt;/span&gt;&lt;/q&gt; Lefebvre, deux lutteurs décédés dans un accident de voiture le 24 décembre 1985.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1297580/24-decembre-1781-le-premier-sapin-decore-en-amerique-du-nord</link>
+      <pubDate>Thu, 24 Dec 2026 20:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/8d4323e2-50ed-4283-bbee-7d137a8307f0/2026-12-18_16_09_00_lhistoireestencorejeune_0000_master.m3u8" length="28080000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/8d4323e2-50ed-4283-bbee-7d137a8307f0/2026-12-18_16_09_00_lhistoireestencorejeune_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:29:15</itunes:duration>
+    </item>
     <item>
       <title>Le meilleur de la semaine du 14 décembre 2026</title>
       <description>&lt;p&gt;Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : l’adoption du calendrier grégorien, la fermeture de la centrale nucléaire de Tchernobyl, le Boston Tea Party et la diffusion du premier épisode des &lt;em&gt;Simpson&lt;/em&gt;.&lt;/p&gt;</description>
