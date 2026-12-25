@@ -42,17 +42,17 @@ nouveau spectacle réservé au Canada apparaît dans les avertissements.
 ## Journal
 
 <!-- RUN_LOG_START -->
-Last update: 2026-12-24 23:00 UTC
+Last update: 2026-12-25 16:02 UTC
 
 ### Feeds
 
 - ✅ [betisier](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6327.xml) — 10 episodes, latest 2025-12-29 06:00 ET
 - ✅ [changement](https://ouellettejeanphilippe-source.github.io/mohlio/feed_13061.xml) — 38 episodes, latest 2026-12-23 16:00 ET
-- ✅ [decrypteurs](https://ouellettejeanphilippe-source.github.io/mohlio/feed_11099.xml) — 64 episodes, latest 2026-12-18 11:35 ET
+- 🆕 [decrypteurs](https://ouellettejeanphilippe-source.github.io/mohlio/feed_11099.xml) — 65 episodes, latest 2026-12-25 11:00 ET
 - ✅ [evelyne](https://ouellettejeanphilippe-source.github.io/mohlio/feed_14015.xml) — 19 episodes, latest 2026-11-23 16:30 ET
 - ✅ [explique](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6108.xml) — 104 episodes, latest 2026-12-12 06:00 ET
 - ✅ [gtav](https://ouellettejeanphilippe-source.github.io/mohlio/feed_yt_gtav.xml) — 20 episodes, latest unknown
-- 🆕 [histoire](https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml) — 36 episodes, latest 2026-12-24 15:30 ET
+- ✅ [histoire](https://ouellettejeanphilippe-source.github.io/mohlio/feed_14021.xml) — 36 episodes, latest 2026-12-24 15:30 ET
 - ✅ [hockey](https://ouellettejeanphilippe-source.github.io/mohlio/feed_6104.xml) — 81 episodes, latest 2026-12-22 15:45 ET
 - ✅ [journee](https://ouellettejeanphilippe-source.github.io/mohlio/feed_9887.xml) — 136 episodes, latest 2026-12-19 07:00 ET
 - ✅ [niquet](https://ouellettejeanphilippe-source.github.io/mohlio/feed_12095.xml) — 117 episodes, latest 2026-12-17 08:00 ET
@@ -67,13 +67,8 @@ Last update: 2026-12-24 23:00 UTC
 - `changement`: podcast RSS unavailable (podcast RSS returned no channel)
 - `decrypteurs`: podcast RSS unavailable (podcast RSS returned no channel)
 - `evelyne`: podcast RSS unavailable (podcast RSS returned no channel)
-- `explique`: no new episode for the last 3 expected publications
 - `histoire`: podcast RSS unavailable (podcast RSS returned no channel)
 - `hockey`: podcast RSS unavailable (podcast RSS returned no channel)
-- `journee`: no new episode for the last 3 expected publications
 - `niquet`: podcast RSS unavailable (podcast RSS returned no channel)
-- `niquet`: no new episode for the last 3 expected publications
-- `recherche`: no new episode for the last 3 expected publications
 - `spectacles`: 7 special(s) not resolved, most likely reserved to Canada: run `python main.py --shows spectacles` from Canada to add them
-- `une`: no new episode for the last 3 expected publications
 <!-- RUN_LOG_END -->

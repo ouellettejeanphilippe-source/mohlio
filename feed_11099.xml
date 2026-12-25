@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_11099.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 18 Dec 2026 16:35:00 +0000</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 16:35:00 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg</url>
       <title>Décrypteurs : le balado</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Décrypteurs : le balado</itunes:summary>
+    <item>
+      <title>&lt;strong&gt;Place aux Bots d’Or!&lt;/strong&gt;</title>
+      <description>&lt;p&gt;En guise de premier épisode spécial des Fêtes, &lt;em&gt;Les décrypteurs&lt;/em&gt; vous présentent le Gala des Bots d’Or, au cours duquel des prix seront remis aux événements et personnages marquants de l’année dans le monde du web et de la technologie.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1297267/place-aux-bots-dor</link>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/74b5d6ef-74c2-4f4a-bad0-2f1c67b4a0cf/2026-12-17_14_09_40_decrypteurslebaladoohdio_0000_master.m3u8" length="65264000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/74b5d6ef-74c2-4f4a-bad0-2f1c67b4a0cf/2026-12-17_14_09_40_decrypteurslebaladoohdio_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:07:59</itunes:duration>
+    </item>
     <item>
       <title>&lt;strong&gt;Alerte aux cybermenaces&lt;/strong&gt;</title>
       <description>&lt;p&gt;Le portrait inquiétant des cybermenaces visant le Canada; la mise en garde de chefs d’État contre une catastrophe imminente causée par l’IA; la formation de littératie en IA offerte par Ottawa suivie par Nicholas; l’adoption du projet de loi C-22; la majorité des mémoires et des thèses rédigées avec l’IA au Québec.&lt;/p&gt;</description>
