@@ -9,8 +9,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_7791.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:00:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/pouvez-vous-repeter-la-question.jpg</url>
       <title>Pouvez-vous répéter la question?</title>
@@ -20,6 +20,15 @@
     <itunes:author>ICI Radio-Canada Première</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Entouré de trois panélistes à la langue bien pendue, Pierre Brassard revisite l'actualité et se fait un malin plaisir à passer les nouvelles de la semaine à la moulinette de son humour unique et décalé. C'est aussi une occasion pour les auditeurs de mesurer leurs connaissances à celles des participants!</itunes:summary>
+    <item>
+      <title>Pouvez-vous répéter 2026?</title>
+      <description>&lt;p&gt;Dans cette émission spéciale de 90 minutes, Pierre Brassard reçoit Virginie Fortin, Eve Landry et Francis Reddy pour revisiter l’actualité de l’année 2026. Ces personnalités devront répondre à des questions sur : les citations de Mark Carney, les élections provinciales, le slogan &lt;q data-attributes="{"lang":{"value":"fr","label":"Français"},"value":{"html":"Bismillah, c’est les ténèbres ","text":"Bismillah, c’est les ténèbres "}}"&gt;&lt;span lang="fr" title="Français"&gt;Bismillah, c’est les ténèbres &lt;/span&gt;&lt;/q&gt;, le « &lt;em&gt;six seven &lt;/em&gt; » du pape, le retour de Céline Dion, Angine de Poitrine, le Kraft Dinner et Trump à la FIFA. David Beaucage chante aussi une chanson en direct pour conclure l’année. &lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/7791/humour-quiz-jeu-pierre-brassard/1299801/pouvez-vous-repeter-2026</link>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/8d8cc5af-ea98-46eb-b758-0bc3dc8ad57b/2026-12-28_14_13_41_repeterlaquestionwweb_0000_master.m3u8" length="79152000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/8d8cc5af-ea98-46eb-b758-0bc3dc8ad57b/2026-12-28_14_13_41_repeterlaquestionwweb_0000_master.m3u8?v=2</guid>
+      <itunes:duration>01:22:27</itunes:duration>
+    </item>
     <item>
       <title>&lt;em&gt;Dunesday&lt;/em&gt;, et un petit chat roux</title>
       <description>&lt;p&gt;Cette semaine, Pierre Brassard reçoit Nicolas Ouellet, Chanel Mings et Chloée Deblois, qui doivent répondre à des questions sur : le G20 organisé par Donald Trump, le départ de Paul Martin, l’échange de cadeaux à l’Assemblée nationale, une mystérieuse expérience parisienne, la consommation du comédien Mathieu Kassovitz, notre Denis Villeneuve national et Zeus le petit chat roux.&lt;/p&gt;</description>
