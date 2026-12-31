@@ -8,8 +8,8 @@
     <generator>mohlio</generator>
     <ttl>15</ttl>
     <atom:link href="https://ouellettejeanphilippe-source.github.io/mohlio/feed_6104.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Tue, 22 Dec 2026 20:45:00 +0000</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 20:45:00 +0000</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 20:30:00 +0000</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:30:00 +0000</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/ohdio-balado-visuel-moteur-tellement-hockey-2026.jpeg</url>
       <title>Tellement hockey</title>
@@ -18,6 +18,15 @@
     <itunes:image href="https://images.radio-canada.ca/q_auto,w_300/v1/audio/balado/1x1/ohdio-balado-visuel-moteur-tellement-hockey-2026.jpeg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Tellement hockey</itunes:summary>
+    <item>
+      <title>Le Canadien se souhaite santé et confiance en 2027</title>
+      <description>&lt;p&gt;Kent Hughes a présenté un bilan de mi-saison où les nombreuses blessures qui affligent le Canadien et le manque de confiance de l’équipe ont tenu les rôles principaux. Le DG du Tricolore a abordé les performances de son premier trio, en deçà des attentes du public, mais peut-être pas de celles de la direction. En fin d’épisode, l’équipe présente ses faits saillants de l’année et discute des grands événements qui ont marqué le monde du hockey en 2026.&lt;/p&gt;</description>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6104/tellement-hockey-martin-leclerc-alexandre-coupal-gascon/1300163/le-canadien-se-souhaite-sante-et-confiance-en-2027</link>
+      <pubDate>Wed, 30 Dec 2026 20:30:00 +0000</pubDate>
+      <enclosure url="https://rcavmedias-static.akamaized.net/hls/7cffbf3e-e2e7-4258-9ba4-fefa88759651/2026-12-30_15_01_40_tellementhockey_0000_master.m3u8" length="54000000" type="audio/mpeg" />
+      <guid isPermaLink="false">https://rcavmedias-static.akamaized.net/hls/7cffbf3e-e2e7-4258-9ba4-fefa88759651/2026-12-30_15_01_40_tellementhockey_0000_master.m3u8?v=2</guid>
+      <itunes:duration>00:56:15</itunes:duration>
+    </item>
     <item>
       <title>Dylan Larkin répond aux attentes</title>
       <description>&lt;p&gt;Depuis son arrivée chez le Canadien, les performances du joueur de centre Dylan Larkin donnent raison aux dirigeants de l’équipe qui ont payé un fort prix pour l’acquérir. Contre le Wild du Minnesota, cette semaine, l’attaquant américain a inscrit un superbe but gagnant face à l’une des équipes qui espéraient initialement l’acquérir.&lt;/p&gt;&lt;p&gt;À Toronto, la déroute des Leafs se poursuit et la tension monte entre l’entraîneur-chef Jim Hiller et ses joueurs.&lt;/p&gt;&lt;p&gt;Et on évoque le décès d’Antti Niemi, ancien gardien du Tricolore et champion de la Coupe Stanley, qui vient bouleverser le monde du hockey.&lt;/p&gt;</description>
@@ -461,7 +470,8 @@
     </item>
     <item>
       <title>Les Sabres mouvants</title>
-      <description>&lt;p&gt;Le scénario était parfait pour une victoire du Canadien : de nombreuses punitions décernées aux Sabres, dont la confiance était ébranlée, et une foule déchaînée au Centre Bell. Or, il a suffi d'un mauvais rebond de rondelle pour que le vent tourne et que les Sabres remportent le quatrième match de la série qui les oppose au Canadien. On est maintenant à égalité 2 à 2, et les hommes de Martin St-Louis devront maintenant jouer avec plus d'urgence pour espérer remporter cette série contre l'une des meilleures équipes de la LNH.&lt;/p&gt;</description>
+      <description>&lt;p&gt;Le scénario était parfait pour une victoire du Canadien : de nombreuses punitions décernées aux Sabres, dont la confiance était ébranlée, et une foule déchaînée au Centre Bell. Or, il a suffi d'un mauvais rebond de rondelle pour que le vent tourne et que les Sabres remportent le quatrième match de la série qui les oppose au Canadien. On est maintenant à égalité 2 à 2, et les hommes de Martin St-Louis devront maintenant jouer avec plus d'urgence pour espérer remporter cette série contre l'une des meilleures équipes de la LNH.
+&lt;/p&gt;</description>
       <link>https://ici.radio-canada.ca/ohdio/balados/6104/tellement-hockey-martin-leclerc-alexandre-coupal-gascon/1170549/les-sabres-mouvants</link>
       <pubDate>Wed, 13 May 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://rcavmedias-static.akamaized.net/hls/227deb3f-908c-43a3-80de-2d0ac4f666ad/2026-05-13_06_05_48_tellementhockey_0000_master.m3u8" length="40976000" type="audio/mpeg" />
